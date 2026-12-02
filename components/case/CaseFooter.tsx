@@ -25,8 +25,10 @@ import s from './CaseFooter.module.css';
 export function CaseFooter({ work, next }: { work: Work; next: Work }) {
   const rows = [
     { key: 'live', label: 'Live', href: work.links.live, detail: hostOf(work.links.live) },
-    { key: 'repo', label: 'Source', href: work.links.repo, detail: repoOf(work.links.repo) },
-    { key: 'package', label: 'Package', href: work.links.package, detail: hostOf(work.links.package) },
+    { key: 'repo', label: 'Source', href: work.links.repo, detail: work.links.repo ? repoOf(work.links.repo) : '' },
+    isPlay(work.links.package)
+      ? { key: 'package', label: 'Google Play', href: work.links.package, detail: 'Get it on Google Play' }
+      : { key: 'package', label: 'Package', href: work.links.package, detail: hostOf(work.links.package) },
   ].filter((row): row is { key: string; label: string; href: string; detail: string } =>
     Boolean(row.href),
   );
@@ -75,6 +77,10 @@ export function CaseFooter({ work, next }: { work: Work; next: Work }) {
       <NextWork next={next} from={work.accent.dark} />
     </footer>
   );
+}
+
+function isPlay(url?: string): boolean {
+  return hostOf(url) === 'play.google.com';
 }
 
 function hostOf(url?: string): string {

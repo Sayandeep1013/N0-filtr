@@ -2464,3 +2464,4 @@ at the old `n0-filtr.vercel.app` address should land on `nofilterr.in`.
 - **/about** names TomeVoice as the product the studio sells.
 - **Redirect.** `next.config.ts` sends every path on host `n0-filtr.vercel.app` to the same path on
   `https://nofilterr.in` with a 308. Matched on that one host, so per-deploy preview URLs still work.
+- D-067 addendum (2 Dec): the TomeVoice case study and /apps link only to Google Play — no source or GitHub download links (owner's call). `links.repo` is optional; a Play package row reads "Get it on Google Play".

@@ -83,7 +83,7 @@ export interface Work {
   year: number;
   /** Replaces tonik's LOCATION row in the spec table. */
   status: "live" | "archived" | "in-progress";
-  links: { live?: string; repo: string; package?: string };
+  links: { live?: string; repo?: string; package?: string };
   /** Sampled from the project, contrast-corrected. */
   accent: { light: string; dark: string };
   /** true → the case-study page uses `accent.light` as its ground. */

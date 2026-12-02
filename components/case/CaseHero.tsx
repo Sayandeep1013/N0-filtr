@@ -120,6 +120,7 @@ export function CaseHero({
 
 /** `https://tessera-brown-pi.vercel.app` → `tessera-brown-pi.vercel.app`. */
 function liveLabel(work: Work): string {
+  if (!work.links.live && work.links.package?.includes('play.google.com')) return 'Google Play';
   if (!work.links.live) return work.status === 'archived' ? 'Archived' : 'Not deployed';
   try {
     return new URL(work.links.live).host;
