@@ -116,7 +116,7 @@ export const SITE = {
   /** The wordmark's own casing. Used where the brand is set, not where it is read aloud. */
   wordmark: 'NO FiLTER',
   description: 'A studio for work that does not need softening.',
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://nofilter.studio',
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://nofilterr.in',
 } as const;
 
 /* ── contact details ───────────────────────────────────────────────────────
@@ -146,7 +146,7 @@ export const CONTACT = {
      on a domain we never owned, so mail to it bounced (I-040, now closed). This is
      also the support address on the Google payments profile, and the two must
      match for the payment gateway's check (D-066). */
-  email: 'nofilterr.agency@gmail.com',
+  email: 'support@nofilterr.in',
   /**
    * tonik's second footer row is "OPPORTUNITIES AT TONIK → Work with us",
    * linking to their careers page. Decision 2 dropped careers, and printing the

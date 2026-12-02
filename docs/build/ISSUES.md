@@ -1180,7 +1180,7 @@ The later event is the newer intent, and that is the right answer.
 
 ---
 
-## I-040 · The contact address is at a different domain from the site  ✅ closed 2026-12-02 (D-066: now nofilterr.agency@gmail.com)
+## I-040 · The contact address is at a different domain from the site  ✅ closed 2026-12-02 (D-066: now support@nofilterr.in on nofilterr.in)
 
 **Found:** phase 04, 2026-08-26 · **Area:** `lib/content/site.ts`
 

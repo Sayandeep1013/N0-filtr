@@ -2432,8 +2432,8 @@ the rule `/privacy` already follows. The footer's privacy link becomes a right-a
 `BUSINESS` (`lib/content/site.ts`), the apps in `lib/content/apps.ts`.
 
 - The **brand stays No Filter** (wordmark untouched). Legal pages print the registered name.
-- `CONTACT.email` is now `nofilterr.agency@gmail.com`. The old `support@nofilter.com` was on a
-  domain nobody owned, so mail bounced. Closes I-040.
+- `CONTACT.email` is now `support@nofilterr.in` (ImprovMX forwards it to the agency Gmail). The old
+  `support@nofilter.com` was on a domain nobody owned, so mail bounced. Closes I-040.
 - The street address lives only on `/contact`. The footer still carries none.
 - **Premium's price is not decided.** `APPS[0].premium.price` is `null`, and `/apps` says
   "announced at launch" rather than inventing a number. Set it here and in the Play Console together.
