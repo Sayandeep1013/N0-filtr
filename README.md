@@ -6,7 +6,7 @@ projects, six services, and a footer you can play with.
 Built with Next.js 15, GSAP and Three.js. Dark, typographic, and heavily animated, with every
 motion value written down and machine-checked before it lands.
 
-**[n0-filtr.vercel.app →](https://n0-filtr.vercel.app)**
+**[n0-filtr.vercel.app →](https://nofilterr.in)**
 
 ![The homepage hero — the Open Aperture, rendered in WebGL](docs/screenshots/home-hero.png)
 
