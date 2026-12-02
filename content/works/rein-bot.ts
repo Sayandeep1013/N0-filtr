@@ -1,7 +1,7 @@
 import type { Work } from "./_types";
 
 /**
- * 04 · ReIN Bot. `40-content-model.md` §2.
+ * 05 · ReIN Bot. `40-content-model.md` §2.
  *
  * ⚠️ The only work with no imagery in its repo at all. `01-PHASES.md` T10.3
  * marks capturing it as a priority for exactly that reason.
@@ -9,7 +9,7 @@ import type { Work } from "./_types";
 export const reinBot: Work = {
   slug: "rein-bot",
   title: "ReIN Bot",
-  order: 4,
+  order: 5,
   thesis: "A free tier can host realtime multiplayer.",
   summary:
     "Guess the anime from its opening — multiplayer party game with server-side fuzzy answer matching, curated 20s clips, and an all-free-tier stack.",

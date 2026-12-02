@@ -1,10 +1,10 @@
 import type { Work } from "./_types";
 
-/** 08 · ReelShell. `40-content-model.md` §2. */
+/** 09 · ReelShell. `40-content-model.md` §2. */
 export const reelshell: Work = {
   slug: "reelshell",
   title: "ReelShell",
-  order: 8,
+  order: 9,
   thesis: "A terminal can be a streaming client.",
   summary: "Terminal-native streaming service.",
   services: ["Engineering"],

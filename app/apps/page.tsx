@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { BUSINESS } from '@/lib/content/site';
 import { APPS } from '@/lib/content/apps';
+import { WORKS } from '@/lib/content/works';
 import {
   LegalPage,
   LegalList,
@@ -28,7 +29,37 @@ function priceLine(price: string | null) {
     : 'Price: announced at launch. Google Play always shows the price in your currency before you pay.';
 }
 
-const sections: LegalSection[] = APPS.flatMap((app) => [
+/* Everything else the studio has built (D-067). None of it is sold: each is
+   free, its source public, and its case study on this site. Listed so the page
+   answers "what else does this business make?" as plainly as "what does it
+   sell?" — and so a reader sees TomeVoice is one product among a body of work,
+   not a storefront. */
+const sold = new Set(APPS.map((app) => app.slug));
+const others = WORKS.filter((work) => !sold.has(work.slug));
+
+const STATUS: Record<string, string> = {
+  live: 'live',
+  archived: 'archived',
+  'in-progress': 'in progress',
+};
+
+const otherSection: LegalSection = {
+  heading: 'Our other apps and tools',
+  body: [
+    `Besides ${APPS.map((app) => app.name).join(' and ')}, the studio has built these. They are not for sale: each is free and its source code is public.`,
+    <LegalList
+      key="others"
+      items={others.map((work) => (
+        <>
+          <LegalLink href={`/works/${work.slug}`}>{work.title}</LegalLink> — {work.summary}{' '}
+          ({work.tools.slice(0, 3).join(', ')}; {STATUS[work.status] ?? work.status})
+        </>
+      ))}
+    />,
+  ],
+};
+
+const sections: LegalSection[] = [...APPS.flatMap((app) => [
   {
     heading: `${app.name}: ${app.tagline}`,
     body: [
@@ -37,6 +68,14 @@ const sections: LegalSection[] = APPS.flatMap((app) => [
         {app.platform} ·{' '}
         <LegalLink href={app.storeUrl}>{app.storeLabel}</LegalLink> ·{' '}
         <LegalLink href={app.privacyUrl}>{app.name} privacy policy</LegalLink>
+      </LegalParagraph>,
+      <LegalParagraph key="more">
+        <LegalLink href={app.caseStudy}>How {app.name} was built</LegalLink>
+        {app.sourceUrl ? (
+          <>
+            {' '}· <LegalLink href={app.sourceUrl}>Source code</LegalLink>
+          </>
+        ) : null}
       </LegalParagraph>,
     ],
   },
@@ -58,13 +97,13 @@ const sections: LegalSection[] = APPS.flatMap((app) => [
       'Payment is taken by Google Play, inside the app. Premium is digital and is delivered instantly after payment; nothing is shipped. See the refund policy for refunds.',
     ],
   },
-]);
+]), otherSection];
 
 export default function AppsPage() {
   return (
     <LegalPage
       title="Apps"
-      intro={`Besides client work, ${BUSINESS.legalName} makes and sells its own apps.`}
+      intro={`${BUSINESS.legalName} designs, builds and publishes its own apps. TomeVoice is the one we sell; the rest are free and open source.`}
       sections={sections}
     />
   );

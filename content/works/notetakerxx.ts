@@ -1,10 +1,10 @@
 import type { Work } from "./_types";
 
-/** 11 · NoteTakerXX. `40-content-model.md` §2. */
+/** 12 · NoteTakerXX. `40-content-model.md` §2. */
 export const notetakerxx: Work = {
   slug: "notetakerxx",
   title: "NoteTakerXX",
-  order: 11,
+  order: 12,
   thesis: "Notes have coordinates.",
   summary:
     "Spatial note-taking — notes placed on a dot grid and linked with rope curves.",

@@ -31,7 +31,10 @@ export const ABOUT = {
     lead: 'No Filter designs and builds software. Small enough that the person who drew the screen is the person who shipped it.',
     body: [
       'Most studios hand a design to a developer and call the join a process. We removed the join. It is the single decision everything else here follows from — the work we take, the way we quote it, the fact that every case study on this site ends in a repository you can read rather than a client logo.',
-      'Twelve products so far. All of them ours, all of them running, and several of them still wrong in ways we will tell you about before you ask.',
+      'Thirteen products so far. All of them ours, all of them running, and several of them still wrong in ways we will tell you about before you ask.',
+      /* D-067. The one the business is built on, named where a visitor asks
+         "who are these people" — with a link to check it. */
+      'The one we sell is TomeVoice, an Android app that reads any book aloud with voices that run on the phone. We designed it, built it and ship it ourselves, fifty-three releases so far — its case study is the first one on this site.',
     ],
   },
 
@@ -80,7 +83,7 @@ export const ABOUT = {
        than no wall at all — so the heading sat above a wall with no people in
        it. Same cadence, accurate subject. D-060. */
     heading: 'no filter is the work',
-    lead: 'Forty-five artefacts from twelve products — the screens, the documents, the diagrams and the dead ends. This is what the work actually looks like from the inside.',
+    lead: 'Forty-five artefacts from thirteen products — the screens, the documents, the diagrams and the dead ends. This is what the work actually looks like from the inside.',
   },
 
   open: {

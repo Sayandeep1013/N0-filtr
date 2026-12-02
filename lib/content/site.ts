@@ -15,7 +15,7 @@
  * cannot drift from reality; phase 4 replaces this with `WORKS.length` once
  * lib/content/works.ts exists.
  */
-export const WORKS_COUNT = 12;
+export const WORKS_COUNT = 13;
 
 export interface NavLink {
   label: string;
@@ -102,7 +102,7 @@ export const HERO = {
   selectedWord: 'build',
   /** The 2-up mono rail above the hairline at the section's foot. */
   labelLeft: '0→1 design and engineering for founders who ship',
-  labelRight: '12 shipped projects · 6 services',
+  labelRight: '13 shipped projects · 6 services',
 } as const;
 
 /* ── identity ──────────────────────────────────────────────────────────────

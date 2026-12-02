@@ -1,10 +1,10 @@
 import type { Work } from "./_types";
 
-/** 07 · TermTypo. `40-content-model.md` §2. */
+/** 08 · TermTypo. `40-content-model.md` §2. */
 export const termtypo: Work = {
   slug: "termtypo",
   title: "TermTypo",
-  order: 7,
+  order: 8,
   thesis: "A terminal can be a ranked competitive arena.",
   summary:
     "Terminal-first multiplayer typing test — ranked 1v1 races, an ELO ladder and a global leaderboard, cross-play between the CLI and a companion web app.",

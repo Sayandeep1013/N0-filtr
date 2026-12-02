@@ -1,10 +1,10 @@
 import type { Work } from "./_types";
 
-/** 02 · CanVas. `40-content-model.md` §2. */
+/** 03 · CanVas. `40-content-model.md` §2. */
 export const coCanvas: Work = {
   slug: "co-canvas",
   title: "CanVas",
-  order: 2,
+  order: 3,
   thesis: "A URL is the whole account system.",
   summary:
     "Realtime collaborative rooms pairing a shared block-editor document with a shared Excalidraw canvas — join by room name, no accounts, synced live via Yjs over a Cloudflare Worker.",

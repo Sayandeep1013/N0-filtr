@@ -10,6 +10,7 @@ import { reinBotBody } from './rein-bot';
 import { solidusBody } from './solidus';
 import { termtypoBody } from './termtypo';
 import { tesseraBody } from './tessera';
+import { tomevoiceBody } from './tomevoice';
 import { valobotBody } from './valobot';
 
 /**
@@ -48,6 +49,7 @@ export const WORK_BODIES: Record<string, Block[]> = {
   'solidus': solidusBody,
   'termtypo': termtypoBody,
   'tessera': tesseraBody,
+  'tomevoice': tomevoiceBody,
   'valobot': valobotBody,
 };
 
