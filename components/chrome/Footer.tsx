@@ -42,6 +42,14 @@ function EmailText({ address }: { address: string }) {
   );
 }
 
+const LEGAL_LINKS = [
+  { href: '/apps', label: 'Apps' },
+  { href: '/terms', label: 'Terms' },
+  { href: '/refund-policy', label: 'Refunds' },
+  { href: '/contact', label: 'Contact' },
+  { href: '/privacy', label: 'Privacy policy' },
+];
+
 export function Footer() {
   const servicesRef = useRef<HTMLDivElement>(null);
   useSiblingDim(servicesRef, {
@@ -122,9 +130,15 @@ export function Footer() {
               <ApertureMark />
             </span>
             <span data-t="label">{year}</span>
-            <Link href="/privacy" data-t="label" className={s.privacy}>
-              Privacy policy
-            </Link>
+            {/* D-066: the pages a payment gateway's KYC reads. One row, the
+                privacy link's style, pushed right as the privacy link was. */}
+            <nav aria-label="Legal" className={s.legal}>
+              {LEGAL_LINKS.map(({ href, label }) => (
+                <Link key={href} href={href} data-t="label" className={s.privacy}>
+                  {label}
+                </Link>
+              ))}
+            </nav>
           </div>
         </div>
 
