@@ -2440,3 +2440,27 @@ the rule `/privacy` already follows. The footer's privacy link becomes a right-a
 - Every `BUSINESS` value must match the Google payments profile exactly. Change both together.
 
 Asked for by Sayandeep, 2026-12-02. Built from the TomeVoice repo session (Opus 5.5).
+
+## D-067 · 2026-12-02 · TomeVoice leads the work; the vercel.app address redirects
+
+**Context.** Sayandeep: the site should read as the place TomeVoice's maker lives, with TomeVoice
+"integrated properly" alongside the other apps, its pictures taken from GitHub; and anyone arriving
+at the old `n0-filtr.vercel.app` address should land on `nofilterr.in`.
+
+**Decision.**
+
+- **TomeVoice is work 01** (`content/works/tomevoice.ts`, body in `content/works/bodies/`). It takes
+  the full-width opener; every other work moves down one number and Tessera becomes a wide-right
+  card. `WORKS_LAYOUT` is nine rows and still alternates. `WORKS_COUNT` and the hero rail say 13.
+- **Its pictures are real screenshots.** The app's README shots are portrait and every image slot
+  here is landscape (16:10 boards, 21:9 card and hero), so they are composed three phones to a
+  16:10 plate (`public/media/works/tomevoice-*.webp`, 1× and @2x) on a #181818 ground. The poster's
+  six phones bleed off the top and bottom on purpose, because the card and hero crop to 21:9. They
+  are greyed by `--media-grade` like every product image (D-035). The script that made them is not
+  in the repo; rerun it from the TomeVoice screenshots if they change.
+- **/apps** links TomeVoice's case study and source. It also gains "Our other apps and tools",
+  generated from `WORKS`, so the page shows the whole body of work and says plainly that only
+  TomeVoice is sold.
+- **/about** names TomeVoice as the product the studio sells.
+- **Redirect.** `next.config.ts` sends every path on host `n0-filtr.vercel.app` to the same path on
+  `https://nofilterr.in` with a 308. Matched on that one host, so per-deploy preview URLs still work.

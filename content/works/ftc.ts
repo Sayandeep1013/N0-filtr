@@ -1,10 +1,10 @@
 import type { Work } from "./_types";
 
-/** 10 · FTC. `40-content-model.md` §2. */
+/** 11 · FTC. `40-content-model.md` §2. */
 export const ftc: Work = {
   slug: "ftc",
   title: "FTC",
-  order: 10,
+  order: 11,
   thesis: "No client decides the outcome.",
   summary:
     "Realtime multiplayer card game with a server-authoritative rules engine.",

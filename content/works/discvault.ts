@@ -1,10 +1,10 @@
 import type { Work } from "./_types";
 
-/** 03 · DiscVault. `40-content-model.md` §2. */
+/** 04 · DiscVault. `40-content-model.md` §2. */
 export const discvault: Work = {
   slug: "discvault",
   title: "DiscVault",
-  order: 3,
+  order: 4,
   thesis: "An attachment cap is a block size.",
   summary:
     "Chunked large-file storage on Discord's free-tier attachment limits, retrieved via a SHA-256-verified manifest — controlled from CLI, website, desktop exe, and Android apk.",

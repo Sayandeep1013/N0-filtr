@@ -11,14 +11,17 @@ import { solidus } from '@/content/works/solidus';
 import { ftc } from '@/content/works/ftc';
 import { notetakerxx } from '@/content/works/notetakerxx';
 import { droiddoodle } from '@/content/works/droiddoodle';
+import { tomevoice } from '@/content/works/tomevoice';
 
 /**
- * The twelve works, in `order`. `40-content-model.md` §2.
+ * The thirteen works, in `order`. `40-content-model.md` §2 named twelve;
+ * TomeVoice, the studio's own product, joined them first in line (D-067).
  *
  * One module per work in `content/works/`; this file is the only place they are
  * assembled, so a route never imports twelve things to render a grid.
  */
 export const WORKS: Work[] = [
+  tomevoice,
   tessera,
   coCanvas,
   discvault,
@@ -96,26 +99,33 @@ export interface CardPlacement {
   parallax: number;
 }
 
+/* D-067: TomeVoice took the full-width opener and Tessera stepped down to a
+   wide-right. Nine rows now, and the rhythm still alternates — full ·
+   wide-right · pair · wide-left · pair · wide-right · pair · wide-left · pair —
+   so no two heavy cells touch and no two wides hang from the same edge in a
+   row. */
 export const WORKS_LAYOUT: CardPlacement[] = [
-  { slug: 'tessera', column: '1 / 13', row: 1, parallax: 0 },
+  { slug: 'tomevoice', column: '1 / 13', row: 1, parallax: 0 },
 
-  { slug: 'co-canvas', column: '1 / 7', row: 2, parallax: -8 },
-  { slug: 'rein-bot', column: '8 / 13', row: 2, parallax: -10 },
+  { slug: 'tessera', column: '5 / 13', row: 2, parallax: -12 },
 
-  { slug: 'discvault', column: '1 / 9', row: 3, parallax: -12 },
+  { slug: 'co-canvas', column: '1 / 7', row: 3, parallax: -8 },
+  { slug: 'rein-bot', column: '8 / 13', row: 3, parallax: -10 },
 
-  { slug: 'valobot', column: '1 / 6', row: 4, parallax: -8 },
-  { slug: 'termtypo', column: '7 / 13', row: 4, parallax: -10 },
+  { slug: 'discvault', column: '1 / 9', row: 4, parallax: -12 },
 
-  { slug: 'martini', column: '5 / 13', row: 5, parallax: -12 },
+  { slug: 'valobot', column: '1 / 6', row: 5, parallax: -8 },
+  { slug: 'termtypo', column: '7 / 13', row: 5, parallax: -10 },
 
-  { slug: 'reelshell', column: '1 / 7', row: 6, parallax: -8 },
-  { slug: 'solidus', column: '8 / 13', row: 6, parallax: -10 },
+  { slug: 'martini', column: '5 / 13', row: 6, parallax: -12 },
 
-  { slug: 'notetakerxx', column: '1 / 9', row: 7, parallax: -12 },
+  { slug: 'reelshell', column: '1 / 7', row: 7, parallax: -8 },
+  { slug: 'solidus', column: '8 / 13', row: 7, parallax: -10 },
 
-  { slug: 'ftc', column: '1 / 6', row: 8, parallax: -8 },
-  { slug: 'droiddoodle', column: '7 / 13', row: 8, parallax: -10 },
+  { slug: 'notetakerxx', column: '1 / 9', row: 8, parallax: -12 },
+
+  { slug: 'ftc', column: '1 / 6', row: 9, parallax: -8 },
+  { slug: 'droiddoodle', column: '7 / 13', row: 9, parallax: -10 },
 ];
 
 export function placementFor(slug: string): CardPlacement | undefined {

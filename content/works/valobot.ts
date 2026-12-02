@@ -1,10 +1,10 @@
 import type { Work } from "./_types";
 
-/** 06 · ValoBot. `40-content-model.md` §2. */
+/** 07 · ValoBot. `40-content-model.md` §2. */
 export const valobot: Work = {
   slug: "valobot",
   title: "ValoBot",
-  order: 6,
+  order: 7,
   thesis: "A model with no cutoff, if it fetches first.",
   summary:
     "Valorant esports intelligence dashboard — live match, team and player data from VLR.gg plus CYPHER, a Groq-powered conversational analyst grounded in that live context.",

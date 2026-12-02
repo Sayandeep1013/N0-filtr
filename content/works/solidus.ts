@@ -1,10 +1,10 @@
 import type { Work } from "./_types";
 
-/** 09 · Solidus. `40-content-model.md` §2. */
+/** 10 · Solidus. `40-content-model.md` §2. */
 export const solidus: Work = {
   slug: "solidus",
   title: "Solidus",
-  order: 9,
+  order: 10,
   thesis: "A sideloaded app can still be updated.",
   summary:
     "Real-time multiplayer Bingo on Expo and Supabase — ranked auto-matchmaking, private rooms and bot practice, with a leaderboard tracking wins and win rate.",
