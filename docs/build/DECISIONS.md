@@ -2416,3 +2416,27 @@ was overwritten. Click, tap, Space or Enter toggles; arrows step.
 **Cost:** none on `/` — the motion modules are dynamic imports (D-064). `npm run verify` exit 0:
 tokens 138/138, motion 283/283, budget 7/7, JS on `/` 357.7 KB. `npm run figures`: both audits pass;
 `lines.mjs` 0 floating ends on both.
+
+## D-066 · 2026-12-02 · Legal pages for the payment gateway's KYC
+
+**Context.** Nofilterr Agency (the studio's registered trading name, two r's) sells its own apps on
+Google Play, TomeVoice first. Google's payouts in India go through BillDesk, whose KYC reads the
+business website listed on the Google payments profile, which is this site. A verifier looks for:
+who the business is, a registered address, what it sells and at what price, terms, a refund and
+cancellation policy, and a contact page.
+
+**Decision.** Four plain prose pages in `/privacy`'s column, sharing a new `<LegalPage />`
+(`components/legal/`): `/apps`, `/terms`, `/refund-policy`, `/contact`. No motion beyond the loader,
+the rule `/privacy` already follows. The footer's privacy link becomes a right-aligned row of five
+(Apps · Terms · Refunds · Contact · Privacy policy). The registered details live in
+`BUSINESS` (`lib/content/site.ts`), the apps in `lib/content/apps.ts`.
+
+- The **brand stays No Filter** (wordmark untouched). Legal pages print the registered name.
+- `CONTACT.email` is now `nofilterr.agency@gmail.com`. The old `support@nofilter.com` was on a
+  domain nobody owned, so mail bounced. Closes I-040.
+- The street address lives only on `/contact`. The footer still carries none.
+- **Premium's price is not decided.** `APPS[0].premium.price` is `null`, and `/apps` says
+  "announced at launch" rather than inventing a number. Set it here and in the Play Console together.
+- Every `BUSINESS` value must match the Google payments profile exactly. Change both together.
+
+Asked for by Sayandeep, 2026-12-02. Built from the TomeVoice repo session (Opus 5.5).

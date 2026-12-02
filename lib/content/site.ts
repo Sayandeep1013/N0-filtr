@@ -142,7 +142,11 @@ export const CONTACT = {
      reading `support@nofilter.com` in the footer of `nofilter.studio` will read
      it as a typo, and mail sent to an unowned domain bounces silently. Flagged
      in the handoff; see I-040. */
-  email: 'support@nofilter.com',
+  /* 2026-12-02, Sayandeep: the studio's real mailbox. `support@nofilter.com` was
+     on a domain we never owned, so mail to it bounced (I-040, now closed). This is
+     also the support address on the Google payments profile, and the two must
+     match for the payment gateway's check (D-066). */
+  email: 'nofilterr.agency@gmail.com',
   /**
    * tonik's second footer row is "OPPORTUNITIES AT TONIK → Work with us",
    * linking to their careers page. Decision 2 dropped careers, and printing the
@@ -155,6 +159,25 @@ export const CONTACT = {
   /** No street address. The locality and the offset are the whole row. */
   city: 'Kolkata, IN',
   gmt: 'GMT+5:30',
+} as const;
+
+/* ── the business, as registered ───────────────────────────────────────────
+   D-066, 2026-12-02. The studio sells its own apps (TomeVoice first) through
+   Google Play, and Google's payouts in India go through BillDesk, whose KYC
+   reads this site: who the business is, where it is, what it sells, at what
+   price, and how refunds work. Every value here must match the Google payments
+   profile *exactly*, so change them there and here together.
+
+   The brand on the site stays **No Filter** (the wordmark); the registered
+   trading name is **Nofilterr Agency**, two r's, and that is what the legal
+   pages print. */
+export const BUSINESS = {
+  legalName: 'Nofilterr Agency',
+  owner: 'Subham Mistry',
+  address: ['Jalgachi, Boinchberia', 'South 24 Parganas, West Bengal 743375', 'India'],
+  jurisdiction: 'South 24 Parganas, West Bengal, India',
+  /** How long we take to answer, in working days. Used by /contact and /refund-policy. */
+  replyDays: 2,
 } as const;
 
 export interface SocialLink {

@@ -47,6 +47,13 @@ const SECTIONS = [
     ],
   },
   {
+    /* D-066: the studio now sells its own apps; each has its own policy. */
+    heading: 'Our apps',
+    body: [
+      'This policy covers this website. Each of our apps has its own privacy policy, linked from its Google Play page and from the Apps page here. The TomeVoice policy is at sites.google.com/view/tomevoice. Purchases in our apps are processed by Google Play; we never see your card or bank details.',
+    ],
+  },
+  {
     heading: 'Your data',
     body: [
       'If you have emailed us and want that deleted, ask and it will be. There is no dashboard to do it in because there is no dashboard.',

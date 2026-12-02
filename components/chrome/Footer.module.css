@@ -93,6 +93,7 @@
 
 .meta {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.5rem;
   padding-top: 1.25rem;
@@ -110,8 +111,18 @@
   color: var(--text-primary);
 }
 
+/* D-066: the legal links get their own full-width row under the mark and the
+   year; five of them do not fit beside the year in a 1fr column, and right-
+   aligned wrapping read as ragged. */
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  flex-basis: 100%;
+  gap: 0.5rem 1.25rem;
+  padding-top: 0.75rem;
+}
+
 .privacy {
-  margin-left: auto;
   color: var(--text-primary);
   transition: opacity var(--dur-fast) var(--ease-in-out);
 }

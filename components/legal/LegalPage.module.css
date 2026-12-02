@@ -1,0 +1,76 @@
+/* <LegalPage /> — the prose column `/privacy` set (30-page-specs.md: single column,
+   --t-p, 7/12), shared by /apps, /terms, /refund-policy and /contact. D-066. */
+
+.page {
+  padding-top: 10rem;
+  padding-bottom: var(--section-y);
+}
+
+.column {
+  width: calc(7 * var(--col) + 6 * var(--grid-gap));
+  max-width: 100%;
+}
+
+.title {
+  margin: 0;
+  color: var(--text-primary);
+  font-weight: 400;
+}
+
+.intro {
+  margin: 1.5rem 0 0;
+  color: var(--text-secondary);
+}
+
+.section {
+  margin-top: 3rem;
+}
+
+.heading {
+  margin: 0 0 1rem;
+  color: var(--text-primary);
+  font-weight: 400;
+}
+
+.body {
+  margin: 0 0 1rem;
+  color: var(--text-secondary);
+}
+
+.link {
+  color: var(--accent-ink);
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+}
+
+@media (max-width: 767px) {
+  .page {
+    padding-top: 7rem;
+    padding-bottom: 4rem;
+  }
+
+  .section {
+    margin-top: 2rem;
+  }
+}
+
+.list {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+  color: var(--text-secondary);
+}
+
+.list li {
+  margin-bottom: 0.5rem;
+}
+
+.address {
+  margin: 0 0 1rem;
+  color: var(--text-secondary);
+  font-style: normal;
+}
+
+.updated {
+  margin-top: 3rem;
+  color: var(--text-secondary);
+}
