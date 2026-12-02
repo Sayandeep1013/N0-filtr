@@ -35,7 +35,11 @@ function priceLine(price: string | null) {
    sell?" — and so a reader sees TomeVoice is one product among a body of work,
    not a storefront. */
 const sold = new Set(APPS.map((app) => app.slug));
-const others = WORKS.filter((work) => !sold.has(work.slug));
+/* Santioni (`martini`) is a study of another company's website, not an app or
+   a tool of ours, so it stays on /works and off the page a payment verifier
+   reads as "what this business makes". */
+const NOT_A_PRODUCT = new Set(['martini']);
+const others = WORKS.filter((work) => !sold.has(work.slug) && !NOT_A_PRODUCT.has(work.slug));
 
 const STATUS: Record<string, string> = {
   live: 'live',
