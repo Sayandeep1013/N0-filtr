@@ -25,9 +25,9 @@ export const tomevoice: Work = {
   industries: ["Mobile", "AI"],
   year: 2026,
   status: "live",
+  /* Google Play only, by the owner's call: the page sells the app, so it
+     points at the store and not at the source or the GitHub downloads. */
   links: {
-    live: "https://github.com/Sayandeep1013/TomeVoice/releases/latest",
-    repo: "https://github.com/Sayandeep1013/TomeVoice",
     package: "https://play.google.com/store/apps/details?id=app.tomevoice",
   },
   /* The app's own accent — the orange of its Play button and its Forest theme —

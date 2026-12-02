@@ -43,7 +43,6 @@ export const APPS: StudioApp[] = [
     storeUrl: 'https://play.google.com/store/apps/details?id=app.tomevoice',
     privacyUrl: 'https://sites.google.com/view/tomevoice',
     caseStudy: '/works/tomevoice',
-    sourceUrl: 'https://github.com/Sayandeep1013/TomeVoice',
     free: [
       'Opening and reading books in every supported format',
       'Listening with every voice, at any speed, with the screen off',

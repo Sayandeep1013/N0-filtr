@@ -62,7 +62,7 @@ export const tomevoiceBody: Block[] = [
   {
     type: 'quote',
     text: 'No account. No cloud. Your books never leave the phone.',
-    attribution: 'TomeVoice README',
+    attribution: 'TomeVoice',
   },
   {
     type: 'spec',
@@ -95,7 +95,7 @@ export const tomevoiceBody: Block[] = [
       },
       {
         key: 'Shipped',
-        value: ['53 releases since 23 Oct 2026', 'GitHub, GPL-3.0', 'Google Play'],
+        value: ['53 releases since 23 Oct 2026', 'Google Play'],
       },
     ],
   },
@@ -132,11 +132,11 @@ export const tomevoiceBody: Block[] = [
   {
     type: 'prose',
     heading: 'What it cost',
-    body: "**Old phones.** A natural voice that is instant on a new phone stutters on a slow 32-bit one, so there are two APKs, a speed test before any download, and the phone's own voice as the default that always works.\n\n**Two builds.** The GitHub build keeps every feature and every voice; the Google Play build is a separate one that meets the store's rules. Keeping two builds of one app honest is ongoing work, not a one-off.\n\n**Fifty-three releases in six weeks** is also the cost of listening: most of them answer something a reader reported.",
+    body: "**Old phones.** A natural voice that is instant on a new phone stutters on a slow 32-bit one, so there is a speed test before any download and the phone's own voice as the default that always works.\n\n**Fifty-three releases in six weeks** is also the cost of listening: most of them answer something a reader reported.",
   },
   {
     type: 'prose',
     heading: 'Where it does not work yet',
-    body: "Android only — there is no iPhone version. Bengali has no natural voice yet, so a Bengali book uses the phone's. Per-character voices are English-only and experimental. Comics (CBZ, CBR), old Word **.doc** files, picture-only DjVu files and playing audiobooks you already own are on the list, not in the app.\n\nThat list is in the README too, under *Not built yet*, because a reader should find out what it cannot do before they try.",
+    body: "Android only — there is no iPhone version. Bengali has no natural voice yet, so a Bengali book uses the phone's. Per-character voices are English-only and experimental. Comics (CBZ, CBR), old Word **.doc** files, picture-only DjVu files and playing audiobooks you already own are on the list, not in the app.\n\nWe say so here because a reader should find out what it cannot do before they try.",
   },
 ];
