@@ -7,7 +7,7 @@ export const termtypo: Work = {
   order: 8,
   thesis: "A terminal can be a ranked competitive arena.",
   summary:
-    "Terminal-first multiplayer typing test — ranked 1v1 races, an ELO ladder and a global leaderboard, cross-play between the CLI and a companion web app.",
+    "A typing race that lives in the terminal. Ranked one-on-one races, an Elo ladder and a global leaderboard, with the CLI and a web app playing each other.",
   services: ["Product Design", "Engineering"],
   tools: ["Python", "TypeScript", "WebSockets"],
   industries: ["Dev Tools", "Realtime"],

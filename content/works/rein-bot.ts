@@ -12,7 +12,7 @@ export const reinBot: Work = {
   order: 5,
   thesis: "A free tier can host realtime multiplayer.",
   summary:
-    "Guess the anime from its opening — multiplayer party game with server-side fuzzy answer matching, curated 20s clips, and an all-free-tier stack.",
+    "A multiplayer party game: name the anime from twenty seconds of its opening. The server forgives typos, and the whole stack runs on free tiers.",
   services: ["Product Design", "Engineering"],
   tools: ["PostgreSQL", "Supabase", "FFmpeg", "GitHub Actions"],
   industries: ["Realtime"],

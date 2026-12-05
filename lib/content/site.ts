@@ -63,9 +63,12 @@ export const SERVICES: ServiceSummary[] = [
    and engineering" / "for people who ship" — which is tonik's cadence with our
    services dropped in. It says what we do and nothing about who we are.
 
-   This one earns the name. "Nothing lost" is the same claim the footer tagline
-   makes ("No filter between the idea and the thing") without repeating its
-   words, and the first line names both halves of what we actually sell.
+   D-068 replaced "Design and build / with nothing lost". The new pair says the
+   thing the studio is arranged around (D-060's "same hands"): the people who
+   draw a screen build it. "by the same hands" was tried first and measured
+   795px against the old line's 697 at 1512, running into the ring; "by one
+   team" is 520. "Nothing lost" moved to the footer tagline, which
+   no longer plays on the old one-r name, and "built" is the selected word.
 
    Length is a design constraint here, not a preference. At `--t-h1` (6rem) a
    line much past sixteen characters wraps inside the headline's 60% measure,
@@ -79,9 +82,9 @@ export const SERVICES: ServiceSummary[] = [
 
 export const HERO = {
   /** Line 1. */
-  lineOne: 'Design and build',
+  lineOne: 'Drawn and built',
   /** Line 2. The play control sits inline before it, in the text flow. */
-  lineTwo: 'with nothing lost',
+  lineTwo: 'by one team',
   /**
    * One word in the headline is drawn as if the visitor had selected it.
    *
@@ -99,23 +102,42 @@ export const HERO = {
    * rewriting the headline cannot leave a stale index behind. If it matches
    * nothing, the line renders plain. See D-021.
    */
-  selectedWord: 'build',
+  selectedWord: 'built',
   /** The 2-up mono rail above the hairline at the section's foot. */
-  labelLeft: '0→1 design and engineering for founders who ship',
+  labelLeft: 'Product design and engineering from Kolkata',
   labelRight: '13 shipped projects · 6 services',
 } as const;
 
 /* ── identity ──────────────────────────────────────────────────────────────
    The canonical origin, used for `metadataBase`, the OG card's absolute URLs
-   and the manifest. **Chosen by Sayandeep on 2026-08-26**: `nofilter.studio`.
-   Open item 5 is closed. It still reads from an env var first so a preview
+   and the manifest. `nofilter.studio` was chosen on 2026-08-26 and never
+   registered; the site has lived at `nofilterr.in` since D-066/D-067. It still reads from an env var first so a preview
    deploy can point at its own origin without a code change. */
 
 export const SITE = {
-  name: 'No Filter',
+  /* Nofilterr, two r's, one word: the studio's real name and the root of its
+     registered one (Nofilterr Agency). It was "No Filter" until D-068. */
+  name: 'Nofilterr',
   /** The wordmark's own casing. Used where the brand is set, not where it is read aloud. */
-  wordmark: 'NO FiLTER',
-  description: 'A studio for work that does not need softening.',
+  wordmark: 'NO FiLTERR',
+  /** The home page's <title>. Every other page is `<page> — Nofilterr`. */
+  title: 'Nofilterr — design and engineering studio',
+  description:
+    'Nofilterr designs and builds apps, websites and software in Kolkata, India. Makers of TomeVoice, the Android app that reads any book aloud, offline.',
+  /** The meta keywords. Search engines mostly ignore them; other crawlers do not. */
+  keywords: [
+    'Nofilterr',
+    'Nofilterr Agency',
+    'design and engineering studio',
+    'app development',
+    'Android apps',
+    'website development',
+    'product design',
+    'creative development',
+    'WebGL',
+    'Kolkata',
+    'TomeVoice',
+  ],
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://nofilterr.in',
 } as const;
 
@@ -168,9 +190,9 @@ export const CONTACT = {
    price, and how refunds work. Every value here must match the Google payments
    profile *exactly*, so change them there and here together.
 
-   The brand on the site stays **No Filter** (the wordmark); the registered
-   trading name is **Nofilterr Agency**, two r's, and that is what the legal
-   pages print. */
+   The brand on the site is **Nofilterr** (D-068; it was "No Filter" until
+   then); the registered trading name is **Nofilterr Agency**, two r's, and
+   that is what the legal pages print. */
 export const BUSINESS = {
   legalName: 'Nofilterr Agency',
   owner: 'Subham Mistry',
@@ -217,7 +239,7 @@ export const SOCIALS_CONFIRMED: SocialLink[] = SOCIALS.filter((s) => !s.provisio
  * 2026-08-26** over two alternates; open item 6 is closed. tonik's is
  * "DESIGNING A VISION OF BIG THINKING FOUNDERS".
  */
-export const FOOTER_TAGLINE = 'No filter between the idea and the thing';
+export const FOOTER_TAGLINE = 'Nothing lost between the idea and the thing';
 
 /**
  * Tally form id for the contact panel. Empty means the styled native fallback
@@ -293,7 +315,7 @@ export const STACK_LABEL = 'The stack';
    Set in `--t-h3` (2rem / 2.5rem), not `--t-h2`. That is measured, not chosen:
    tonik's equivalent heading is `t-heading-3-rg`, 32.9px on a 41.125px leading
    at a 16.45 root, and there is no 5rem step anywhere on their site. See I-031. */
-export const WORKS_INTRO = 'We draw it, we build it, we deploy it. The same hands do all three.';
+export const WORKS_INTRO = 'Thirteen products, each designed, built and shipped here. The first is the one we sell.';
 
 /* ── the showreel ──────────────────────────────────────────────────────────
    `20-components-and-motion.md` §15. The hero's play control *becomes* the
@@ -335,7 +357,7 @@ export const SHOWREEL = {
   /** The mono label above the player. */
   label: 'Showreel',
   /** The heading that fades in beside the player. */
-  title: 'Twelve things, built end to end.',
+  title: 'Thirteen products, built end to end.',
   /** Rendered next to the title while `srcWebm` is still the baked stand-in. */
   isPlaceholder: true,
 } as const;
@@ -351,6 +373,8 @@ export const SERVICES_INTRO = {
      thing the six services actually have in common. D-060, and it counted
      five until D-062 added App Development. */
   lead: 'Six services. No handover between any of them.',
+  /** /services' meta description. D-068. */
+  meta: 'Product design, branding, websites, creative development, engineering and app development from Nofilterr, done by the people who will build it.',
 } as const;
 
 /* ── the culture section ───────────────────────────────────────────────────
@@ -372,7 +396,7 @@ export const SERVICES_INTRO = {
 export const CULTURE = {
   label: 'Our studio',
   heading: 'A studio the size of the work.',
-  lead: 'No account layer, no handover, no telephone game between the person who drew it and the person who built it. The constraint is the point — it is why the work ships.',
+  lead: 'No account managers, no handover, no message passed down a line between the person who drew it and the person who built it. Staying small is the reason the work ships.',
 
   /**
    * Six frames on the twelve-column grid.
@@ -387,7 +411,7 @@ export const CULTURE = {
     { caption: 'The desk, most days', column: '1 / 6', row: 1, ratio: '4 / 3', parallax: false },
     { caption: 'Reading a closed system', column: '7 / 13', row: 1, ratio: '5 / 4', parallax: true },
     { caption: 'Where the grain came from', column: '2 / 6', row: 2, ratio: '4 / 5', parallax: true },
-    { caption: 'Twelve repositories, one voice', column: '7 / 12', row: 2, ratio: '4 / 3', parallax: false },
+    { caption: 'Thirteen products, one voice', column: '7 / 12', row: 2, ratio: '4 / 3', parallax: false },
     { caption: 'Shipping on a free tier', column: '1 / 7', row: 3, ratio: '16 / 10', parallax: false },
     { caption: 'The part that took the longest', column: '8 / 13', row: 3, ratio: '4 / 3', parallax: true },
   ],
@@ -404,12 +428,13 @@ export const BLOG_ROW = {
 
 /**
  * `/works`. `30-page-specs.md` §`/works` gives the heading as "Selected work";
- * the lead is ours, and it says the thing that actually distinguishes this list
- * from a studio's — every one of them is a repository you can open.
+ * D-068 made it "All the work", because nothing is left out. The lead says where
+ * each case study ends: Google Play for TomeVoice (D-067), a live deploy or
+ * public code for the other twelve.
  */
 export const WORKS_INDEX = {
-  heading: 'Selected work',
-  lead: 'Twelve products, each one built rather than art-directed. Every card below goes to a case study, and every case study ends in a deploy and a repository you can read.',
+  heading: 'All the work',
+  lead: 'Thirteen products, each one designed and built here. Every card opens a case study. TomeVoice ends at Google Play; the other twelve end at a live deploy or code you can read.',
 } as const;
 
 /**

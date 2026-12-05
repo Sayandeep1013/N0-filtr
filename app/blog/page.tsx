@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { POSTS } from '@/lib/content/posts';
 import { postBodyBySlug } from '@/content/posts';
-import { SITE } from '@/lib/content/site';
 import { BlogIndex } from '@/components/blog/BlogIndex';
 import { CtaBlock } from '@/components/ui/CtaBlock';
 
@@ -21,8 +20,9 @@ import { CtaBlock } from '@/components/ui/CtaBlock';
  * waiting for prose; see `content/posts/index.ts` on why they are not stubs.
  */
 export const metadata: Metadata = {
-  title: `Writing — ${SITE.name}`,
-  description: 'What we learned building the twelve, written down while it was still fresh.',
+  title: 'Blog',
+  description:
+    'Notes from building our own apps and sites: what broke, what it cost to find out, and what we changed.',
 };
 
 export default function BlogPage() {
@@ -41,7 +41,7 @@ export default function BlogPage() {
         posts={written}
         categories={categories}
         heading="Notes from the build."
-        lead="Everything here came out of building something on this site. No round-ups, no predictions — the specific thing we got wrong and what it cost to find out."
+        lead="Everything here came out of building something on this site. No round-ups and no predictions. Each post is one thing we got wrong and what it cost to find out."
       />
       <CtaBlock />
     </>

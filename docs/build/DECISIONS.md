@@ -2432,6 +2432,7 @@ the rule `/privacy` already follows. The footer's privacy link becomes a right-a
 `BUSINESS` (`lib/content/site.ts`), the apps in `lib/content/apps.ts`.
 
 - The **brand stays No Filter** (wordmark untouched). Legal pages print the registered name.
+  *Superseded by D-068 (2026-12-06): the brand is Nofilterr and the wordmark reads `NO FiLTERR`.*
 - `CONTACT.email` is now `support@nofilterr.in` (ImprovMX forwards it to the agency Gmail). The old
   `support@nofilter.com` was on a domain nobody owned, so mail bounced. Closes I-040.
 - The street address lives only on `/contact`. The footer still carries none.
@@ -2465,3 +2466,66 @@ at the old `n0-filtr.vercel.app` address should land on `nofilterr.in`.
 - **Redirect.** `next.config.ts` sends every path on host `n0-filtr.vercel.app` to the same path on
   `https://nofilterr.in` with a 308. Matched on that one host, so per-deploy preview URLs still work.
 - D-067 addendum (2 Dec): the TomeVoice case study and /apps link only to Google Play — no source or GitHub download links (owner's call). `links.repo` is optional; a Play package row reads "Get it on Google Play".
+
+## D-068 · 2026-12-06 · Nofilterr, two r's, everywhere; and the copy is rewritten
+
+**Context.** Sayandeep: *"update the nofilterr site nofilterr.in where ever it says filter with
+single r replace those with rr properly .. and rewrite the whole site properly .. as in the tags
+and creative parts and descriptions"*. The studio is Nofilterr (registered as Nofilterr Agency,
+D-066), on nofilterr.in, but the site called itself "No Filter" in its titles, metadata, wordmark,
+plates and copy. D-066's "the brand stays No Filter" is superseded.
+
+**The name.**
+
+- `SITE.name` is `Nofilterr`. Every page title, the OG and Twitter tags, the manifest, the nav's
+  aria-label, the wordmark's visually-hidden text and the plates' `series` read Nofilterr.
+- **The wordmark is `NO FiLTERR`**, not `NOFiLTERR`. D-011's form is two caps words with a lone
+  lowercase `i`, and the spec builds the mark on that: the `0.22em` gap is a measured element, and
+  the `i`'s dot is the device that rhymes with the aperture. The rename asked for the spelling, not
+  a new mark, so only the second R is added. The spoken and written name is the one word.
+- **The R costs width, measured in the browser** (General Sans 700, at 882 and 1512): `NO FiLTERR`
+  is 13.78% wider. The footer goes from `14vw` to `12.3vw`, which keeps the mark's footprint
+  (1057px at 1512; at 14vw it would be 1203px in a 1178px column). The navbar keeps its `0.925rem`
+  face and its wordmark slot grows from `4.25rem` to `5.3rem` (`.logo` 6rem to 7.05rem). That slot
+  had been overrun since D-017: `NO FiLTER` at 700 measured 74px in 68px. CLAUDE.md §4 and spec 50
+  §1 carry the new numbers.
+- **Organization JSON-LD** in `app/layout.tsx`: name, legal name, URL, logo, email, and only
+  `SOCIALS_CONFIRMED` in `sameAs`. No address; that stays on /contact (D-066).
+- **Titles.** The layout template already adds the name, and most pages added it again, so the
+  live site served "About — No Filter — No Filter". Page titles are now just the page.
+- **Left alone on purpose:** CSS `filter`, `.filter()`, the /works and /blog filter controls, the
+  repo name `N0-filtr`, `package.json`'s `"name": "nofilter"` (internal, changing it churns the
+  lockfile), quoted words of Sayandeep's in comments, and these decision entries, which record what
+  was true when they were written.
+- **Not fixable in code:** `app/opengraph-image.png` bakes `NO FiLTER` and the old description into
+  pixels. `scripts/brand-assets.mjs` now writes `NO FiLTERR` and the new line; run `npm run
+  brand:assets` to regenerate it (needs node_modules and Playwright's browser). The alt text is
+  already updated. `public/media/showreel-placeholder.webm` is a recording of the old page and may
+  show the old navbar wordmark; T10.2 replaces it anyway.
+
+**The copy.** Written with the unslop and frontend-design skills: plain words, British spelling,
+no em dashes in new prose, no claims the content cannot back. Facts that had gone stale were fixed
+on the way: "twelve" products is thirteen since D-067; "every case study ends in a repository" is
+false for TomeVoice (Play only, D-067); "all of them running" was false for the three archived
+works; the 404 said four of five menu pages were unbuilt.
+
+| Slot | Was | Is |
+|---|---|---|
+| Home `<title>` | No Filter | Nofilterr — design and engineering studio |
+| Meta description | A studio for work that does not need softening. | Nofilterr designs and builds apps, websites and software in Kolkata, India. Makers of TomeVoice, the Android app that reads any book aloud, offline. |
+| Hero | Design and build / with nothing lost | Drawn and built / by one team (`built` selected; "by the same hands" measured 795px and ran into the ring) |
+| Hero rail | 0→1 design and engineering for founders who ship | Product design and engineering from Kolkata |
+| Works intro | We draw it, we build it, we deploy it. The same hands do all three. | Thirteen products, each designed, built and shipped here. The first is the one we sell. |
+| Footer tagline | No filter between the idea and the thing | Nothing lost between the idea and the thing |
+| /about lead | No Filter designs and builds software. … | Nofilterr designs, builds and ships software. The person who draws a screen is the person who ships it. |
+| /about wall | no filter is the work | nofilterr is the work |
+| Service headlines | tonik's five ("Where data meets delight", "Turning browsers into believers", "Minus the equity sacrifice", …) | Ours, each a concrete claim the page backs up |
+| App Development | Three of the twelve install…; featured Solidus | Four of thirteen, named; featured TomeVoice |
+| Work summaries | dash-joined spec lists | Two plain sentences each, same facts |
+| CTA block | Get in touch. | Start a project. |
+| Contact submit | Submit a form | Open as an email (it opens a mailto) |
+
+Kept because they were already right: the /about hero heading, the five habits (one body
+tightened), *"Six services. No handover between any of them."*, the industry pages, the service
+FAQs (one question reworded to match its new headline), the case-study bodies and the blog posts.
+The legal pages keep their substance; only titles and descriptions changed.

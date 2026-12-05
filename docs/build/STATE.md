@@ -61,6 +61,10 @@ got it right. Protocol §2.9 is the rule.
 
 ## Where we are
 
+> **2026-12-06 — D-068.** The studio is **Nofilterr** (two r's) everywhere on the site: titles,
+> metadata, JSON-LD, the `NO FiLTERR` wordmark (footer 12.3vw, nav slot 5.3rem), plates. The copy
+> was rewritten in the same pass. `app/opengraph-image.png` still needs `npm run brand:assets`.
+
 > **2026-08-28 — the site is built and is being reviewed round by round.** Sayandeep is working
 > through it in the browser and reporting what is wrong; each round is fixed, verified and
 > committed before the next. The rounds so far: the works-card hover and its travelling title

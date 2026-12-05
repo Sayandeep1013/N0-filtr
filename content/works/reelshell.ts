@@ -6,7 +6,8 @@ export const reelshell: Work = {
   title: "ReelShell",
   order: 9,
   thesis: "A terminal can be a streaming client.",
-  summary: "Terminal-native streaming service.",
+  summary:
+    "A streaming client that runs in the terminal, written in Go and played through mpv.",
   services: ["Engineering"],
   tools: ["Go", "TUI", "mpv"],
   industries: ["Dev Tools"],

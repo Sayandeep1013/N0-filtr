@@ -7,7 +7,7 @@ export const ftc: Work = {
   order: 11,
   thesis: "No client decides the outcome.",
   summary:
-    "Realtime multiplayer card game with a server-authoritative rules engine.",
+    "A realtime multiplayer card game where the server, not the players' browsers, enforces every rule.",
   services: ["Product Design", "Engineering"],
   tools: ["Next.js", "Supabase", "TypeScript"],
   industries: ["Realtime"],

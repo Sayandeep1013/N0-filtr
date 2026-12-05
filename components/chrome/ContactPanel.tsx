@@ -208,7 +208,7 @@ export function ContactPanel() {
           </button>
 
           <p data-t="p" className={cx(s.lead, 'contact__meta')}>
-            Tell us what you are building. We reply to everything, usually within a day.
+            Tell us what you are building. We answer every message, usually within a day.
           </p>
 
           <div className={cx(s.divider, 'contact__meta')} aria-hidden="true" />

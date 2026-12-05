@@ -41,7 +41,7 @@ export async function generateMetadata({
   if (!work) return {};
 
   return {
-    title: `${work.title} — ${SITE.name}`,
+    title: work.title,
     description: work.summary,
     openGraph: {
       title: `${work.title} — ${SITE.name}`,

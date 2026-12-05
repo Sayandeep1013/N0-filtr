@@ -1,5 +1,5 @@
 /**
- * The No Filter mark — the Open Aperture.
+ * The Nofilterr mark — the Open Aperture.
  *
  * A camera iris with its blades **retracted**: the ring is there, the mechanism is
  * there, and the centre is completely clear. The filter is absent. That is the

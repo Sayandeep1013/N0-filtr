@@ -57,11 +57,12 @@ export const SERVICES_FULL: Service[] = [
     slug: "product-design",
     index: 1,
     name: "Product Design",
-    headline: "Your shortcut from idea to shipped. Where data meets delight.",
+    /* D-068. §3's verbatim tonik line until then. */
+    headline: "Screens drawn by the people who will build them.",
     lead: "Most products fail at the join between what was decided and what got built. We work on both sides of it.",
     body: [
-      "Flows, states and edge cases first — the parts that decide whether a product is usable long before anyone argues about a colour. Then the interface, drawn against real content and real constraints.",
-      "Everything is handed over as something a developer can build from, because the same people build it.",
+      "Flows, states and edge cases come first. They decide whether a product is usable long before anyone argues about a colour. Then the interface, drawn against real content and real constraints.",
+      "Every file is something a developer can build from, because the same people build it.",
     ],
     output: [
       "Audit and user tests",
@@ -106,7 +107,7 @@ export const SERVICES_FULL: Service[] = [
     slug: "branding",
     index: 2,
     name: "Branding",
-    headline: "Your culture and DNA, visualised.",
+    headline: "A mark that reads at sixteen pixels, and rules that survive shipping.",
     /* §3 is explicit that this service has **zero** portfolio evidence, and
        says so twice. The lead does not pretend otherwise: it describes the work
        rather than claiming a track record we do not have. Phase 7's page leads
@@ -157,7 +158,7 @@ export const SERVICES_FULL: Service[] = [
     slug: "websites",
     index: 3,
     name: "Websites",
-    headline: "Turning browsers into believers.",
+    headline: "Fast sites, with the motion written by hand.",
     lead: "Sites that load fast, read well and do one thing that nobody expects.",
     body: [
       "Built as applications rather than as pages: real routing, real state, real performance budgets that are measured on every commit rather than checked once before launch.",
@@ -204,7 +205,7 @@ export const SERVICES_FULL: Service[] = [
     slug: "creative-development",
     index: 4,
     name: "Creative Development",
-    headline: "The web, doing things the web isn't supposed to do.",
+    headline: "3D, shaders and physics in the browser, at sixty frames a second.",
     lead: "WebGL, shaders, physics and the kind of interaction that only exists because someone wrote it.",
     body: [
       "Custom GLSL materials, scroll-driven 3D, and simulations that run inside the same animation loop as everything else on the page. Sixty frames a second is a requirement, not an aspiration.",
@@ -251,8 +252,8 @@ export const SERVICES_FULL: Service[] = [
     slug: "engineering",
     index: 5,
     name: "Engineering",
-    headline: "Your technical co-founder. Minus the equity sacrifice.",
-    lead: "Twelve shipped things, most of them realtime, most of them on a free tier.",
+    headline: "Engineers who ask what happens at ten thousand rows.",
+    lead: "Thirteen shipped products. Most are realtime, and most run on a free tier.",
     body: [
       "Server-authoritative game loops, CRDT sync over Cloudflare Workers, chunked storage on an attachment cap, on-device inference driving a canvas. The constraint is usually the interesting part.",
       "You get the repository, the deploy pipeline and someone who can explain every decision in it.",
@@ -276,8 +277,8 @@ export const SERVICES_FULL: Service[] = [
     featuredWorkSlug: "discvault",
     faq: [
       {
-        q: 'What does "technical co-founder" mean in practice?',
-        a: "That we will argue with the spec. You get people who ask what happens at ten thousand rows and who will tell you when the feature you asked for is a symptom of a different problem — which is the part a contractor is not incentivised to do.",
+        q: "What do you bring beyond the code?",
+        a: "An argument with the spec. You get people who ask what happens at ten thousand rows and who will tell you when the feature you asked for is a symptom of a different problem — which is the part a contractor is not incentivised to do.",
       },
       {
         q: "What is your stack?",
@@ -307,11 +308,11 @@ export const SERVICES_FULL: Service[] = [
     slug: "app-development",
     index: 6,
     name: "App Development",
-    headline: "Your product in someone's hand. Installed, not bookmarked.",
-    lead: "Three of the twelve install on a device rather than open in a tab. Android, cross-platform, and desktop.",
+    headline: "Apps people install, tested on a real phone from week one.",
+    lead: "Four of our thirteen products install on a device rather than open in a tab: TomeVoice, Solidus, DiscVault and DroidDoodle. Android, cross-platform and desktop.",
     body: [
       "A phone is a slower computer with a worse connection and a person holding it with one thumb. Everything that is merely inelegant on a laptop is disqualifying there, which is why we build the risky part on a real device in week one rather than in a simulator in week six.",
-      "Cross-platform when the product is mostly screens and sync, native when it is not — DroidDoodle runs a language model on the handset itself, and that is not a thing you reach through a bridge.",
+      "Cross-platform when the product is mostly screens and sync, native where the hardware matters. TomeVoice is Flutter with Kotlin underneath for its speech engine and audio, and DroidDoodle runs a language model on the handset itself.",
     ],
     output: [
       "iOS and Android builds",
@@ -321,11 +322,12 @@ export const SERVICES_FULL: Service[] = [
       "Sideload and update channel",
       "Crash and release monitoring",
     ],
-    tools: ["Expo", "React Native", "Kotlin", "C++", "Supabase", "EAS"],
-    /* Solidus rather than DroidDoodle: both are ours and both are mobile, but
-       one is live and the other is archived, and evidence you can install beats
-       evidence you can only read about. */
-    featuredWorkSlug: "solidus",
+    tools: ["Flutter", "Kotlin", "Expo", "React Native", "C++", "Supabase", "EAS"],
+    /* TomeVoice since D-068: it is live, it is on Google Play, and it is the
+       app the studio sells. Evidence you can install beats evidence you can only
+       read about, which is why it was Solidus (live) over DroidDoodle (archived)
+       before TomeVoice existed. */
+    featuredWorkSlug: "tomevoice",
     faq: [
       {
         q: "Native or cross-platform?",

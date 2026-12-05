@@ -19,6 +19,8 @@
  */
 
 export const ABOUT = {
+  /** The page's meta description. D-068. */
+  meta: 'Nofilterr is a small design and engineering studio in Kolkata, India. The people who draw each screen also build and ship it, including our own Android app, TomeVoice.',
   hero: {
     /* Was §`/about`'s verbatim "We are cool humans and we make a fuss". D-060.
 
@@ -28,31 +30,31 @@ export const ABOUT = {
     heading: 'A studio small enough to answer its own email.',
     /* The email clause moved up into the heading, so the lead stops at the
        handover. It said both, and saying both weakened each. */
-    lead: 'No Filter designs and builds software. Small enough that the person who drew the screen is the person who shipped it.',
+    lead: 'Nofilterr designs, builds and ships software. The person who draws a screen is the person who ships it.',
     body: [
-      'Most studios hand a design to a developer and call the join a process. We removed the join. It is the single decision everything else here follows from — the work we take, the way we quote it, the fact that every case study on this site ends in a repository you can read rather than a client logo.',
-      'Thirteen products so far. All of them ours, all of them running, and several of them still wrong in ways we will tell you about before you ask.',
+      'Most studios hand a design to a developer and call the gap between them a process. We took the gap out. Everything else here follows from that: the work we take on, how we price it, and why our case studies end in a running app, a live site or code you can read, never a client logo.',
+      'Thirteen products so far, all of them our own. Most are live, a few are archived, and several are still wrong in ways their case studies admit before you have to ask.',
       /* D-067. The one the business is built on, named where a visitor asks
          "who are these people" — with a link to check it. */
-      'The one we sell is TomeVoice, an Android app that reads any book aloud with voices that run on the phone. We designed it, built it and ship it ourselves, fifty-three releases so far — its case study is the first one on this site.',
+      'The one we sell is TomeVoice, an Android app that reads any book aloud with voices that run on the phone. We designed it, we built it, and we still ship every update ourselves. It is on Google Play, and its case study opens the work on this site.',
     ],
   },
 
   vision: {
-    label: 'Agency + builder',
+    label: 'Why one team',
     /* The manifesto, run through <RevealText> — which is why it is one string
        rather than paragraphs: the scrub reads across the whole block. */
     manifesto:
-      'We think the gap between deciding something and shipping it is where most software goes wrong. Not the design, not the engineering — the handover. So we do not have one. The studio is arranged so that the same small group carries an idea from the first argument about it to the thing running in production, and everything you can see on this site is the evidence for whether that works.',
+      'Most software goes wrong between deciding something and shipping it. The design is rarely the problem, and neither is the code. The handover is. So we do not have one. The same small team carries an idea from the first argument about it to the version running in production, and everything on this site is the evidence for whether that works.',
   },
 
   meetup: {
     label: 'How we work',
-    heading: 'Five habits, and the reasons we keep them',
+    heading: 'Five habits we keep, and why',
     items: [
       {
         title: 'We build the risky part first',
-        body: 'The thing nobody is sure about goes in week one, not week six. If a project is going to fail on a technical unknown we would both rather find out while it is still cheap.',
+        body: 'The thing nobody is sure about goes in week one, not week six. If a project is going to fail on a technical unknown, we would both rather find out while it is still cheap.',
       },
       {
         title: 'You get a link, not a document',
@@ -64,7 +66,7 @@ export const ABOUT = {
       },
       {
         title: 'Everything is measured',
-        body: 'Bundle size, frame budget, contrast, motion preference. Not because numbers are the point, but because "it feels fast" is not a thing anyone can check.',
+        body: 'Bundle size, frame budget, contrast, reduced motion. Nobody can check "it feels fast", so we check the numbers instead.',
       },
       {
         title: 'We finish',
@@ -82,8 +84,8 @@ export const ABOUT = {
        people per project and a wall of the same three faces is a worse lie
        than no wall at all — so the heading sat above a wall with no people in
        it. Same cadence, accurate subject. D-060. */
-    heading: 'no filter is the work',
-    lead: 'Forty-five artefacts from thirteen products — the screens, the documents, the diagrams and the dead ends. This is what the work actually looks like from the inside.',
+    heading: 'nofilterr is the work',
+    lead: 'Forty-five artefacts from thirteen products: screens, documents, diagrams and dead ends. This is the work as it looks from the inside.',
   },
 
   open: {

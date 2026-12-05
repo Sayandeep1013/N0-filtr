@@ -7,7 +7,7 @@ export const notetakerxx: Work = {
   order: 12,
   thesis: "Notes have coordinates.",
   summary:
-    "Spatial note-taking — notes placed on a dot grid and linked with rope curves.",
+    "Notes you place on a dot grid and tie together with rope curves.",
   services: ["Product Design", "Engineering"],
   tools: ["TypeScript", "Canvas"],
   industries: ["Dev Tools"],

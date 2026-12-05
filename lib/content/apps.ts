@@ -33,7 +33,7 @@ export const APPS: StudioApp[] = [
   {
     slug: 'tomevoice',
     name: 'TomeVoice',
-    tagline: 'Read books aloud',
+    tagline: 'any book, read aloud',
     description: [
       'TomeVoice is an Android app that reads books aloud. It opens the e-books and documents you already have — EPUB, PDF, DOCX, MOBI, FB2, TXT and more — as well as scanned pages and photos of pages, and reads them to you with natural-sounding voices that run on your phone.',
       'It highlights each word as it is read, remembers your place, and keeps your notes and reading journal on your phone. There is no account, no ads and no server of ours in between.',

@@ -7,7 +7,7 @@ export const coCanvas: Work = {
   order: 3,
   thesis: "A URL is the whole account system.",
   summary:
-    "Realtime collaborative rooms pairing a shared block-editor document with a shared Excalidraw canvas — join by room name, no accounts, synced live via Yjs over a Cloudflare Worker.",
+    "Shared rooms with a block-editor document beside an Excalidraw canvas. Join by room name, no accounts; Yjs keeps everyone in sync through a Cloudflare Worker.",
   services: ["Product Design", "Engineering"],
   tools: ["TypeScript", "Yjs", "Cloudflare Workers", "WebSockets"],
   industries: ["Realtime", "Dev Tools"],

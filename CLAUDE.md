@@ -1,6 +1,6 @@
-# No Filter — project context
+# Nofilterr — project context
 
-You are building **nofilter**, a studio site that reproduces the design language and interaction
+You are building **Nofilterr** (two r's; the site called itself "No Filter" until D-068), a studio site that reproduces the design language and interaction
 model of **tonik.com** one-to-one, with our own brand, our own work, and one addition of our own
 (a Matter.js block pit below the footer).
 
@@ -70,7 +70,7 @@ These are wrong often enough to state up front.
    Sayandeep asked for it on 2026-08-26 — see D-017. If you find yourself "fixing" it back to 400,
    read that entry first. Anything else above 400 is drift.
 4. **Everything is `rem`** on the fluid root `calc(0.4375rem + 0.625vw)`, locked to `1rem` at
-   ≤1440px. Only two exceptions: hairlines (`1px`) and the footer wordmark (`14vw`).
+   ≤1440px. Only two exceptions: hairlines (`1px`) and the footer wordmark (`12.3vw`, was `14vw` until D-068).
 5. **Reverses run faster than forwards** — `timeScale(1.2)` panels, `1.5` buttons. Always.
 6. **All hover/parallax/text-reveal is gated at `>991px`** via `gsap.matchMedia`, never a raw
    resize listener.

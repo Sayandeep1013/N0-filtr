@@ -41,7 +41,7 @@ import s from './Artwork.module.css';
  * writing down: **their labels are fiction and ours are facts.** `FIG.04` is
  * the work's actual position in the twelve, the code is the plate's actual
  * seed, the spec line names the instruments actually drawn and the hash they
- * came from. A studio called No Filter should not put a decorative serial
+ * came from. A studio called Nofilterr should not put a decorative serial
  * number on its own work. Everything on the rails is true or it is not there —
  * `edition` is optional and omitted rather than invented. See D-059.
  *
@@ -178,7 +178,7 @@ export function Artwork({
   compact = false,
   family = 'all',
   figure,
-  series = 'No Filter',
+  series = 'Nofilterr',
   code,
   edition,
   className,

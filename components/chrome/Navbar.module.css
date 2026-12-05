@@ -55,13 +55,20 @@
 
    Stated as a sum rather than as `6rem` because the wordmark's fit was arrived
    at painfully (D-011, I-018) and the next person to touch this needs to see
-   that 4.25 is load-bearing rather than one third of a round number. */
+   that 4.25 is load-bearing rather than one third of a round number.
+
+   ── D-068: the wordmark slot is 5.3rem now ─────────────────────────────────
+   `NO FiLTERR` at 0.925rem measures 84.1px at a 16px root (86.5px at 1512),
+   and the old 4.25rem slot had in fact been overrun since the wordmark went
+   700 (D-017): `NO FiLTER` measured 74px in a 68px slot. The face keeps its
+   size, so the letters read exactly as before, and the slot grows to hold
+   them: 1.25 + 0.5 + 5.3 = 7.05rem. There is room; the links sit right. */
 .logo {
   display: flex;
   flex: none;
   align-items: center;
   gap: 0.5rem;
-  width: 6rem;
+  width: 7.05rem;
   height: 1.25rem;
   font-size: 0.925rem;
   color: var(--text-primary);

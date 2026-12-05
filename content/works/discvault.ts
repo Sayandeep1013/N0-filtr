@@ -7,7 +7,7 @@ export const discvault: Work = {
   order: 4,
   thesis: "An attachment cap is a block size.",
   summary:
-    "Chunked large-file storage on Discord's free-tier attachment limits, retrieved via a SHA-256-verified manifest — controlled from CLI, website, desktop exe, and Android apk.",
+    "Large-file storage on Discord's free attachment limit. Files go up in chunks and come back through a SHA-256-checked manifest, from a CLI, website, Windows app or Android app.",
   services: ["Engineering", "App Development"],
   tools: ["TypeScript", "Node", "Discord API", "SHA-256"],
   industries: ["Dev Tools"],

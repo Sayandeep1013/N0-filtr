@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { INDUSTRIES_FULL, industryBySlug, worksInIndustry } from '@/lib/content/industries';
-import { SITE } from '@/lib/content/site';
 import { ServiceNav } from '@/components/chrome/ServiceNav';
 import { SpecTable, type SpecRow } from '@/components/ui/SpecTable';
 import { WorksGrid } from '@/components/works/WorksGrid';
@@ -46,7 +45,7 @@ export async function generateMetadata({
   const industry = industryBySlug(slug);
   if (!industry) return {};
   return {
-    title: `${industry.name} — ${SITE.name}`,
+    title: industry.name,
     description: industry.lead,
   };
 }

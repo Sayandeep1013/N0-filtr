@@ -7,7 +7,7 @@ export const tessera: Work = {
   order: 2,
   thesis: "A drawing is a document an AI can edit.",
   summary:
-    "Code-native pixel-art editor — the canvas is a JSON document with an AI editing agent proposing reviewable pixel diffs on top.",
+    "A pixel-art editor where the canvas is a JSON document. An AI agent proposes changes as pixel diffs you can review, keep or reject.",
   services: ["Product Design", "Engineering"],
   tools: ["TypeScript", "React", "Canvas", "LLM APIs"],
   industries: ["AI", "Creative Coding"],

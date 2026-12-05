@@ -441,7 +441,7 @@ export function WorkCard({ work, className }: { work: Work; className?: string }
                  twelve, and the edition is that position over the real total.
                  D-059 is emphatic about this — the reference generates a
                  catalogue number because it has nothing else to print there,
-                 and a studio called No Filter putting an invented serial on its
+                 and a studio called Nofilterr putting an invented serial on its
                  own work would be the one joke on the site that is at its own
                  expense. `code` is left to default to the seed, which is the
                  plate's actual name. */
