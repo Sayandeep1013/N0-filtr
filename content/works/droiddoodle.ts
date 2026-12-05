@@ -6,7 +6,8 @@ export const droiddoodle: Work = {
   title: "DroidDoodle",
   order: 13,
   thesis: "A phone runs the model that drives the canvas.",
-  summary: "On-device agentic AI driving a drawing canvas on Android.",
+  summary:
+    "An AI agent that runs on an Android phone and draws on a canvas, with no server in the loop.",
   services: ["Product Design", "Engineering", "App Development"],
   tools: ["Kotlin", "C++", "on-device LLM"],
   industries: ["AI", "Mobile"],

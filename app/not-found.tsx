@@ -43,8 +43,8 @@ export default function NotFound() {
           </h1>
 
           <p className={s.lead} data-t="p-big">
-            Either this address is wrong, or the section is still being built. Four of the five
-            things in the menu above are — the studio is putting itself together in public.
+            The address is wrong, or the page has moved. Everything in the menu is here, and
+            every one of these addresses works.
           </p>
 
           <ul className={s.routes}>
@@ -54,7 +54,7 @@ export default function NotFound() {
                   {link.href}
                 </span>
                 <span data-t="label" className={s.routeState}>
-                  in progress
+                  open
                 </span>
               </li>
             ))}

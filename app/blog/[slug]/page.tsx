@@ -4,7 +4,6 @@ import { notFound } from 'next/navigation';
 import { POSTS, postBySlug } from '@/lib/content/posts';
 import { POST_BODIES, postBodyBySlug } from '@/content/posts';
 import { workBySlug } from '@/lib/content/works';
-import { SITE } from '@/lib/content/site';
 import { PostBody } from '@/components/blog/PostBody';
 import { CtaBlock } from '@/components/ui/CtaBlock';
 import { IconCircle } from '@/components/ui/IconCircle';
@@ -49,7 +48,7 @@ export async function generateMetadata({
   const body = postBodyBySlug(slug);
   if (!post || !body) return {};
   return {
-    title: `${post.title} — ${SITE.name}`,
+    title: post.title,
     description: body.standfirst,
     openGraph: { title: post.title, description: body.standfirst, type: 'article' },
   };

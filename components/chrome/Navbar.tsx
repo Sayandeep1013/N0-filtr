@@ -96,7 +96,7 @@ export function Navbar() {
         {/* Mark then wordmark. The mark lived only in the loader, the favicon
             and the OG card and never appeared next to the name — Sayandeep
             asked for it in the bar, tilted. See D-033. */}
-        <Link href="/" className={cx(s.logo, 'nav__logo')} aria-label="No Filter — home">
+        <Link href="/" className={cx(s.logo, 'nav__logo')} aria-label="Nofilterr, home">
           <ApertureMark className={s.mark} />
           <Wordmark />
         </Link>

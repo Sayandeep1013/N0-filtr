@@ -49,7 +49,7 @@ function contactSheet(taken: Taken[]): string {
 
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<title>No Filter — visual contact sheet</title>
+<title>Nofilterr — visual contact sheet</title>
 <style>
   :root { color-scheme: dark; }
   body { margin:0; padding:2rem; background:#161616; color:#efefef;

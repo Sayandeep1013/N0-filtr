@@ -7,7 +7,7 @@ export const solidus: Work = {
   order: 10,
   thesis: "A sideloaded app can still be updated.",
   summary:
-    "Real-time multiplayer Bingo on Expo and Supabase — ranked auto-matchmaking, private rooms and bot practice, with a leaderboard tracking wins and win rate.",
+    "Multiplayer Bingo for phones, on Expo and Supabase. Ranked matchmaking, private rooms, practice against a bot, and a leaderboard of wins and win rate.",
   services: ["Product Design", "Engineering", "App Development"],
   tools: ["Expo", "React Native", "Supabase"],
   industries: ["Mobile", "Realtime"],

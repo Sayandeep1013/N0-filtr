@@ -1,8 +1,9 @@
 /* docs/spec/50-brand-and-3d.md §1 — the wordmark.
 
-   `NO FiLTER`. The spec originally set it lowercase throughout, matching tonik's
+   `NO FiLTERR`. The spec originally set it lowercase throughout, matching tonik's
    own lowercase `tonik`; Sayandeep replaced that with a mixed case on 2026-08-26
-   and the spec now carries the new form. See D-011. */
+   and the spec now carries the new form. See D-011. The second R arrived with
+   the studio's real name, Nofilterr, in D-068. */
 
 .wordmark {
   display: inline-flex;

@@ -36,8 +36,15 @@ Reads as an aperture at 48px and as a clean geometric circle at 16px. Drawn with
 `fill="currentColor"` so it inherits from the loader, nav and footer without variants.
 
 **Wordmark**
-`NO FiLTER` — General Sans **700**, tracking `-0.02em`, the space between the two words tightened
-to `0.22em`. The footer sets it at `14vw` exactly as tonik does.
+`NO FiLTERR` — General Sans **700**, tracking `-0.02em`, the space between the two words tightened
+to `0.22em`. The footer sets it at `12.3vw` (tonik's `14vw` until the second R, see below).
+
+> **`NO FiLTERR` since 2026-12-06 (D-068).** The studio is **Nofilterr**, two r's, one word, and
+> its registered name is Nofilterr Agency; the site had been spelling it with one. The mark keeps
+> every decision below: two words in caps, the tightened gap, the lone lowercase `i`. Only the
+> spelling changed. The readable name (screen readers, titles, metadata) is `Nofilterr`. The extra
+> R makes the mark 13.78% wider, so the footer drops to `12.3vw` to keep its footprint and the
+> navbar's wordmark slot grows from `4.25rem` to `5.3rem` at the same `0.925rem` face.
 
 > **700, not 400 — changed by Sayandeep on 2026-08-26.** This is the single exception to
 > CLAUDE.md non-negotiable §3, which is otherwise intact: the display face is still never bolded

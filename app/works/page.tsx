@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { INDUSTRIES, WORKS } from '@/lib/content/works';
-import { SITE, WORKS_INDEX } from '@/lib/content/site';
+import { WORKS_INDEX } from '@/lib/content/site';
 import { WorksIndex } from '@/components/works/WorksIndex';
 import { CtaBlock } from '@/components/ui/CtaBlock';
 import { BlogRow } from '@/components/blog/BlogRow';
@@ -16,7 +16,7 @@ import { BlogRow } from '@/components/blog/BlogRow';
  * placement map.
  */
 export const metadata: Metadata = {
-  title: `Work — ${SITE.name}`,
+  title: 'Work',
   description: WORKS_INDEX.lead,
 };
 

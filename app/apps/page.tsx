@@ -20,7 +20,7 @@ import {
  */
 export const metadata: Metadata = {
   title: 'Apps',
-  description: `Apps made and sold by ${BUSINESS.legalName}.`,
+  description: `TomeVoice and the other apps made by ${BUSINESS.legalName}: what is free, what Premium is, and how payment works.`,
 };
 
 function priceLine(price: string | null) {

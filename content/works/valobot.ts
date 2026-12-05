@@ -7,7 +7,7 @@ export const valobot: Work = {
   order: 7,
   thesis: "A model with no cutoff, if it fetches first.",
   summary:
-    "Valorant esports intelligence dashboard — live match, team and player data from VLR.gg plus CYPHER, a Groq-powered conversational analyst grounded in that live context.",
+    "A Valorant esports dashboard with live match, team and player data from VLR.gg, and CYPHER, a chat analyst on Groq that answers from that live data.",
   services: ["Product Design", "Engineering"],
   tools: ["Next.js", "TypeScript", "Groq"],
   industries: ["AI"],

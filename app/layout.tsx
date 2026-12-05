@@ -17,7 +17,7 @@ import { CustomCursor } from '@/components/case/CustomCursor';
 import { CursorTrail } from '@/components/motion/CursorTrail';
 import { ContactPanel } from '@/components/chrome/ContactPanel';
 import { Hero3D } from '@/components/hero/Hero3D';
-import { SITE } from '@/lib/content/site';
+import { BUSINESS, CONTACT, SITE, SOCIALS_CONFIRMED } from '@/lib/content/site';
 
 /**
  * `app/opengraph-image.png`, `app/icon.svg` and `app/apple-icon.png` are picked
@@ -31,25 +31,48 @@ import { SITE } from '@/lib/content/site';
  */
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
+  /* The template adds the studio's name, so a page's own `title` is just the
+     page: `title: 'About'`, not `About — Nofilterr`. Until D-068 most pages
+     wrote the name themselves and shipped "About — No Filter — No Filter". */
   title: {
-    default: SITE.name,
+    default: SITE.title,
     template: `%s — ${SITE.name}`,
   },
   description: SITE.description,
   applicationName: SITE.name,
+  keywords: [...SITE.keywords],
+  authors: [{ name: BUSINESS.legalName, url: SITE.url }],
+  creator: BUSINESS.legalName,
+  publisher: BUSINESS.legalName,
   openGraph: {
     type: 'website',
     siteName: SITE.name,
-    title: SITE.name,
+    title: SITE.title,
     description: SITE.description,
     url: '/',
-    locale: 'en',
+    locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: SITE.name,
+    title: SITE.title,
     description: SITE.description,
   },
+};
+
+/* Who the site belongs to, for search engines: the brand, the registered name
+   beside it, and the profiles that are real (SOCIALS_CONFIRMED, never the
+   provisional slots). No address: that lives on /contact only (D-066). */
+const ORGANIZATION_LD = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: SITE.name,
+  legalName: BUSINESS.legalName,
+  alternateName: BUSINESS.legalName,
+  url: SITE.url,
+  logo: `${SITE.url}/icon-512.png`,
+  email: CONTACT.email,
+  description: SITE.description,
+  sameAs: SOCIALS_CONFIRMED.map((social) => social.href),
 };
 
 export const viewport: Viewport = {
@@ -74,6 +97,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           reports normally, which is the property that makes it safe to use
           here and nowhere else. */}
       <body suppressHydrationWarning>
+        {/* A constant of ours, serialised; nothing a visitor supplies reaches it. */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_LD) }}
+        />
         <MotionProvider>
           <a className="skip-link" href="#main">
             Skip to content

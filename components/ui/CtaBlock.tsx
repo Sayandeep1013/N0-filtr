@@ -33,7 +33,7 @@ import s from './CtaBlock.module.css';
  */
 export function CtaBlock({
   label = 'Work with us',
-  heading = 'Get in touch.',
+  heading = 'Start a project.',
 }: {
   label?: string;
   heading?: string;

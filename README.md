@@ -1,12 +1,13 @@
-# No Filter
+# Nofilterr
 
-**A studio site for a studio of one.** Design and engineering for founders who ship — twelve real
-projects, six services, and a footer you can play with.
+**The site of Nofilterr, a small design and engineering studio in Kolkata.** Thirteen real
+projects (TomeVoice, the Android app the studio sells, first), six services, and a footer you can
+play with.
 
 Built with Next.js 15, GSAP and Three.js. Dark, typographic, and heavily animated, with every
 motion value written down and machine-checked before it lands.
 
-**[n0-filtr.vercel.app →](https://nofilterr.in)**
+**[nofilterr.in →](https://nofilterr.in)**
 
 ![The homepage hero — the Open Aperture, rendered in WebGL](docs/screenshots/home-hero.png)
 
@@ -83,7 +84,7 @@ spec line and an edition.
 **Every label on it is true.** `FIG.04` is the work's real position in the twelve, the code is the
 plate's actual seed, and the spec line names the instruments actually drawn and the hash they came
 from. Where there is no real edition number the field is omitted rather than invented — a studio
-called No Filter putting a decorative serial on its own work would be the one joke here at its own
+called Nofilterr putting a decorative serial on its own work would be the one joke here at its own
 expense.
 
 The apparatus is DOM and only the instruments are SVG, which is a correctness choice rather than a
@@ -255,4 +256,4 @@ below 992 rather than degrading into something worse.
 
 ---
 
-<sub>Built by <a href="https://github.com/Sayandeep1013">Sayandeep</a> · No filter between the idea and the thing</sub>
+<sub>Built by <a href="https://github.com/Sayandeep1013">Sayandeep</a> · Nothing lost between the idea and the thing</sub>

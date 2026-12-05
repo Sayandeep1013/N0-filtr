@@ -10,7 +10,7 @@
      and nothing is lit for a visitor who never brings a pointer near it. */
   --mx: -9999px;
   --my: -9999px;
-  /* Generous, because the letters are 14vw — a radius small enough to light one
+  /* Generous, because the letters are 12.3vw — a radius small enough to light one
      letter of a 1rem word lights a third of one letter here. */
   --glow-radius: 15vw;
 }

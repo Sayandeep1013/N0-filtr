@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { SITE, CONTACT } from '@/lib/content/site';
+import { CONTACT } from '@/lib/content/site';
 import s from './privacy.module.css';
 
 /**
@@ -17,8 +17,8 @@ import s from './privacy.module.css';
  * this page is wrong and has to change with it. See I-055.
  */
 export const metadata: Metadata = {
-  title: `Privacy — ${SITE.name}`,
-  description: 'What this site collects, which is almost nothing.',
+  title: 'Privacy',
+  description: 'What nofilterr.in collects about you, which is almost nothing.',
 };
 
 const SECTIONS = [

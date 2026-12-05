@@ -10,7 +10,7 @@ export const martini: Work = {
   order: 6,
   thesis: "A closed WebGL system can be read.",
   summary:
-    "A study of santionispirits.com's WebGL experience at two fidelity tiers: an exact offline mirror and a Next.js/GSAP DOM rebuild of the scroll-driven acts.",
+    "A study of santionispirits.com's WebGL site, done twice: an exact offline mirror, and a rebuild of its scroll-driven scenes in Next.js and GSAP.",
   services: ["Websites", "Engineering"],
   tools: ["GLSL", "WebGL", "Next.js", "GSAP"],
   industries: ["Creative Coding"],

@@ -25,7 +25,7 @@ import s from './HollowMark.module.css';
  * it stay grey. A `:hover` rule cannot do this; it would light the whole word.
  *
  * The second copy is `aria-hidden` and carries no readable text, so a screen
- * reader still hears "No Filter" exactly once.
+ * reader still hears "Nofilterr" exactly once.
  *
  * ── Where the colour comes from ─────────────────────────────────────────────
  *

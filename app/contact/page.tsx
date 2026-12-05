@@ -17,7 +17,7 @@ import {
  */
 export const metadata: Metadata = {
   title: 'Contact',
-  description: `How to reach ${BUSINESS.legalName}.`,
+  description: `How to reach ${BUSINESS.legalName}: email, hours and business address.`,
 };
 
 const sections: LegalSection[] = [
@@ -60,7 +60,7 @@ export default function ContactPage() {
   return (
     <LegalPage
       title="Contact"
-      intro={`${BUSINESS.legalName} — apps, websites and product design.`}
+      intro={`${BUSINESS.legalName} makes apps, websites and products.`}
       sections={sections}
     />
   );

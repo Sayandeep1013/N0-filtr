@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SERVICES_FULL } from '@/lib/content/services';
 import { INDUSTRIES_FULL } from '@/lib/content/industries';
-import { SITE, SERVICES_INTRO } from '@/lib/content/site';
+import { SERVICES_INTRO } from '@/lib/content/site';
 import { IconCircle } from '@/components/ui/IconCircle';
 import { CtaBlock } from '@/components/ui/CtaBlock';
 import { BlogRow } from '@/components/blog/BlogRow';
@@ -27,8 +27,8 @@ import s from './services.module.css';
  * revisits the navigation.
  */
 export const metadata: Metadata = {
-  title: `Services — ${SITE.name}`,
-  description: SERVICES_INTRO.lead,
+  title: 'Services',
+  description: SERVICES_INTRO.meta,
 };
 
 export default function ServicesPage() {

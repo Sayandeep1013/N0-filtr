@@ -64,7 +64,7 @@ const SUBSTITUTION: Record<string, string> = {
 const SENTINEL_PATTERN = new RegExp(Object.keys(SUBSTITUTION).join('|'), 'gi');
 
 const THEME = {
-  name: 'nofilter',
+  name: 'nofilterr',
   type: 'dark' as const,
   colors: {
     'editor.background': '#212121',

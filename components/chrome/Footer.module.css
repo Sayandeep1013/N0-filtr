@@ -129,9 +129,15 @@
 
 /* The one place the site abandons rem — CLAUDE.md non-negotiable §4.
    No display override: Wordmark is inline-flex so the box shrinks to the word
-   and the brand column can measure it. */
+   and the brand column can measure it.
+
+   12.3vw, not 14vw, since D-068. `NO FiLTERR` is 13.78% wider than `NO FiLTER`
+   (measured in the browser, General Sans 700, at 882 and 1512), and at 14vw
+   the extra R ran out of the brand column: 1203px in a 1178px column at 1512.
+   14 / 1.1378 = 12.3, which keeps the mark's footprint exactly where it was
+   (1057px at 1512) and leaves the pit's pile and the glow untouched. */
 .wordmark {
-  font-size: 14vw;
+  font-size: 12.3vw;
   line-height: 0.8;
   color: var(--text-primary);
 }

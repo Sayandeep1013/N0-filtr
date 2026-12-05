@@ -19,7 +19,7 @@ export const tomevoice: Work = {
   order: 1,
   thesis: "A phone can read any book aloud by itself.",
   summary:
-    "An Android app that reads any book aloud — EPUB, PDF, scans, web novels — in natural voices made on the phone, with no account and no cloud.",
+    "An Android app that reads any book aloud, offline: EPUB, PDF, scanned pages, web novels. Natural voices that run on the phone, no account, free on Google Play.",
   services: ["Product Design", "Engineering", "App Development"],
   tools: ["Flutter", "Dart", "Kotlin", "sherpa-onnx", "Tesseract"],
   industries: ["Mobile", "AI"],

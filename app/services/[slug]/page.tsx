@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SERVICES_FULL } from '@/lib/content/services';
 import { WORKS } from '@/lib/content/works';
-import { SITE, STUDIO } from '@/lib/content/site';
+import { STUDIO } from '@/lib/content/site';
 import { ServicePage } from '@/components/services/ServicePage';
 
 /**
@@ -28,7 +28,7 @@ export async function generateMetadata({
   const service = SERVICES_FULL.find((s) => s.slug === slug);
   if (!service) return {};
   return {
-    title: `${service.name} — ${SITE.name}`,
+    title: service.name,
     description: service.lead,
   };
 }

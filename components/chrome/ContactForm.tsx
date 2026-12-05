@@ -214,7 +214,7 @@ export function ContactForm() {
       />
 
       <button type="submit" className={s.submit}>
-        <span>Submit a form</span>
+        <span>Open as an email</span>
         <IconCircle />
       </button>
     </form>

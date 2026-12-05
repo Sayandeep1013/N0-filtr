@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import { ABOUT, ARTEFACT_SEEDS, FLYTHROUGH_SEEDS } from '@/lib/content/about';
-import { SITE } from '@/lib/content/site';
 import { RevealText } from '@/components/ui/RevealText';
 import { Button } from '@/components/ui/Button';
 import { CtaBlock } from '@/components/ui/CtaBlock';
@@ -32,8 +31,8 @@ import s from './about.module.css';
  * photographs.
  */
 export const metadata: Metadata = {
-  title: `About — ${SITE.name}`,
-  description: ABOUT.hero.lead,
+  title: 'About',
+  description: ABOUT.meta,
 };
 
 export default function AboutPage() {
