@@ -107,7 +107,7 @@ export default function AppsPage() {
   return (
     <LegalPage
       title="Apps"
-      intro={`${BUSINESS.legalName} designs, builds and publishes its own apps. TomeVoice is the one we sell; the rest are free and open source.`}
+      intro={`${BUSINESS.legalName} is the business name of ${BUSINESS.owner}, who designs, builds and publishes its apps. TomeVoice is the one we sell; the rest are free and open source.`}
       sections={sections}
     />
   );

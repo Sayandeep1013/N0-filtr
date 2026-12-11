@@ -2529,3 +2529,22 @@ Kept because they were already right: the /about hero heading, the five habits (
 tightened), *"Six services. No handover between any of them."*, the industry pages, the service
 FAQs (one question reworded to match its new headline), the case-study bodies and the blog posts.
 The legal pages keep their substance; only titles and descriptions changed.
+
+## D-069 · 2026-12-11 · TomeVoice Premium is ₹499, for life; /apps says whose business it is
+
+**Context.** BillDesk sent the Google Play merchant application (2612018741) back on 11 Dec 2026
+asking, among other things, for the products sold to be clearly defined and for the brand to be
+shown to belong to the applicant. `/apps` said Premium's price was "announced at launch" and
+listed nothing it unlocks.
+
+**Decision.**
+
+- **Price:** ₹499 in India, one-time, for life (Sayandeep, 11 Dec). `APPS[0].premium.price` is
+  `'₹499'`, so `/apps` prints "Price in India: ₹499, one-time, including applicable taxes".
+  The Play Console product gets the same price when it is created.
+- **Contents:** the thirteen features of TomeVoice's own Premium screen (`PremiumFeature` in
+  `app/lib/premium.dart`), same order, same words. Change both together.
+- **Whose business:** `/apps` opens with "Nofilterr Agency is the business name of Subham
+  Mistry", matching the Google payments profile (Individual, Subham Mistry) and `/terms`.
+
+Asked for by Sayandeep, 2026-12-11. Built from the TomeVoice repo session (Opus 5.5).
