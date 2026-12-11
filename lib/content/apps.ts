@@ -1,10 +1,11 @@
 /**
  * The studio's own apps — what `/apps` lists and what the business sells. D-066.
  *
- * TomeVoice is the first. Premium's price and contents are **not decided yet**
- * (2026-12-02): `premium.price` stays `null` until Sayandeep sets it, and the
- * page then says "announced at launch" instead of inventing a number. When it is
- * set, set it in the Play Console in the same breath, because the two must agree.
+ * TomeVoice is the first. Premium is ₹499 in India, one-time, for life
+ * (Sayandeep, 2026-12-11, D-069), and its contents are the thirteen features of
+ * the app's own Premium screen (`PremiumFeature` in TomeVoice's
+ * app/lib/premium.dart), in the same order and words. Set the same price in the
+ * Play Console when the product is made, because the two must agree.
  */
 export interface StudioApp {
   slug: string;
@@ -50,10 +51,24 @@ export const APPS: StudioApp[] = [
     ],
     premium: {
       name: 'TomeVoice Premium',
-      price: null,
+      price: '₹499',
       summary:
-        'An optional one-time upgrade bought inside the app through Google Play. No subscription and nothing renews: pay once and keep it on every phone signed in to the same Google account.',
-      unlocks: [],
+        'An optional one-time upgrade bought inside the app through Google Play. No subscription and nothing renews: pay once and keep it for life, on every phone signed in to the same Google account.',
+      unlocks: [
+        'Designer themes: eight more colour themes, from Library to Maple',
+        'Scenes: a place drawn behind every screen, liquid glass among them',
+        'Colours of your own: pick the page, the accent and the text yourself',
+        'Liquid glass buttons: glass controls in any theme',
+        "An icon in your theme: the app's icon takes the theme's colours",
+        'More page tones: Vellum and Lamplight, beside the five',
+        'A font of your own: any .ttf or .otf on your phone, on the page',
+        'A voice for each character: who speaks is read in a voice you give them',
+        'Whole books as audio: saved in one go; one chapter at a time stays free',
+        'Scans read to the last page: the first 30 pages of each stay free',
+        'Automatic backups: daily or weekly, to a folder you pick',
+        'Sync: places and quotes on your own server, or with KOReader',
+        'Every stat: all you have read, and each book on its own',
+      ],
     },
   },
 ];
