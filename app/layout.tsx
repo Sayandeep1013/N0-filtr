@@ -18,6 +18,7 @@ import { CursorTrail } from '@/components/motion/CursorTrail';
 import { ContactPanel } from '@/components/chrome/ContactPanel';
 import { Hero3D } from '@/components/hero/Hero3D';
 import { BUSINESS, CONTACT, SITE, SOCIALS_CONFIRMED } from '@/lib/content/site';
+import { SERVICES_FULL } from '@/lib/content/services';
 
 /**
  * `app/opengraph-image.png`, `app/icon.svg` and `app/apple-icon.png` are picked
@@ -61,17 +62,39 @@ export const metadata: Metadata = {
 
 /* Who the site belongs to, for search engines: the brand, the registered name
    beside it, and the profiles that are real (SOCIALS_CONFIRMED, never the
-   provisional slots). No address: that lives on /contact only (D-066). */
+   provisional slots). No street address: that lives on /contact only (D-066).
+   D-070 adds what an AI search tool needs to put the studio in an answer to
+   "a design and engineering studio in Kolkata": a ProfessionalService with
+   its city (the same "Kolkata, IN" the footer prints), what it offers, and
+   what it knows. */
 const ORGANIZATION_LD = {
   '@context': 'https://schema.org',
-  '@type': 'Organization',
+  '@type': ['Organization', 'ProfessionalService'],
+  '@id': `${SITE.url}/#studio`,
   name: SITE.name,
   legalName: BUSINESS.legalName,
   alternateName: BUSINESS.legalName,
   url: SITE.url,
   logo: `${SITE.url}/icon-512.png`,
+  image: `${SITE.url}/icon-512.png`,
   email: CONTACT.email,
   description: SITE.description,
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Kolkata',
+    addressRegion: 'West Bengal',
+    addressCountry: 'IN',
+  },
+  knowsAbout: SITE.keywords.filter((keyword) => !keyword.startsWith('Nofilterr')),
+  makesOffer: SERVICES_FULL.map((service) => ({
+    '@type': 'Offer',
+    itemOffered: {
+      '@type': 'Service',
+      name: service.name,
+      description: service.headline,
+      url: `${SITE.url}/services/${service.slug}`,
+    },
+  })),
   sameAs: SOCIALS_CONFIRMED.map((social) => social.href),
 };
 

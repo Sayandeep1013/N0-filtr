@@ -2548,3 +2548,32 @@ listed nothing it unlocks.
   Mistry", matching the Google payments profile (Individual, Subham Mistry) and `/terms`.
 
 Asked for by Sayandeep, 2026-12-11. Built from the TomeVoice repo session (Opus 5.5).
+
+## D-070 · 2026-12-16 · Findable by AI search: robots, sitemap, llms.txt, IndexNow
+
+**Context.** On 16 Dec 2026 ChatGPT was asked "What is Nofilterr, the studio in Kolkata?" and
+two "studio in Kolkata" questions (temporary chats; the pages it read were taken from its
+conversation JSON). It found nothing about the studio, and said it had "no reliable public
+listing". The site had no `/robots.txt`, `/sitemap.xml` or `/llms.txt` (all 404), and ChatGPT's
+web search leans on Bing's index. The Kolkata questions were answered from directories
+(GoodFirms, DesignRush, Sortlist) and from other studios' home pages.
+
+**Decision.**
+
+- `app/robots.ts`: every crawler allowed, AI crawlers included; `/probe` kept out.
+- `app/sitemap.ts`: made from `WORKS`, `SERVICES_FULL`, `INDUSTRIES_FULL` and `POST_BODIES`,
+  the same lists the routes come from.
+- `app/llms.txt/route.ts`: the studio in plain text (llmstxt.org), also made from those lists.
+  TomeVoice's line is written there by hand, because its case study says "free on Google Play"
+  and the store page is not public yet. An assistant repeats what it reads.
+- The site's JSON-LD is now `Organization` + `ProfessionalService`, with the city only (Kolkata,
+  as the footer prints it; the street address stays on `/contact`, D-066), the services as
+  offers, and `knowsAbout` from the keywords.
+- `.github/workflows/indexnow.yml`: after each Vercel production deploy (GitHub
+  `deployment_status`), every sitemap URL is sent to IndexNow. The key file is
+  `public/1b6fe9d525431729497bf52f725243ab.txt`; IndexNow keys are public by design.
+
+Not in code, for Sayandeep to approve one by one: Bing Webmaster Tools, and free profiles on
+GoodFirms, DesignRush, Sortlist, Clutch and Google Business Profile.
+
+Built from the TomeVoice repo session (Opus 5.5), at Sayandeep's request.

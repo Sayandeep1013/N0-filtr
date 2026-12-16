@@ -1,0 +1,43 @@
+# After each production deploy on Vercel, tell Bing (and the other IndexNow
+# engines: Yandex, Seznam, Naver) which pages exist, so they read the new
+# version within hours instead of weeks. ChatGPT's search leans on Bing's
+# index, so a page Bing has not read is a page ChatGPT cannot cite. D-070.
+#
+# The key is public by design: IndexNow checks that the same value is served
+# at https://nofilterr.in/<key>.txt (public/<key>.txt), which proves the ping
+# comes from the site's owner. It is not a secret.
+name: IndexNow
+
+on:
+  deployment_status:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    env:
+      SITE: https://nofilterr.in
+      KEY: 1b6fe9d525431729497bf52f725243ab
+    steps:
+      - name: Send every page in the sitemap
+        run: |
+          set -euo pipefail
+          # The deploy has just gone live; give the edge a moment to serve it.
+          sleep 30
+          curl -fsS "$SITE/$KEY.txt" | grep -qx "$KEY" || { echo "::error::$SITE/$KEY.txt does not serve the key"; exit 1; }
+          urls=$(curl -fsS "$SITE/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's#</\?loc>##g')
+          count=$(printf '%s\n' "$urls" | grep -c . || true)
+          [ "$count" -gt 0 ] || { echo "::error::No URLs in $SITE/sitemap.xml"; exit 1; }
+          body=$(printf '%s\n' "$urls" | python3 -c 'import json,sys,os; print(json.dumps({"host": "nofilterr.in", "key": os.environ["KEY"], "keyLocation": os.environ["SITE"] + "/" + os.environ["KEY"] + ".txt", "urlList": [l.strip() for l in sys.stdin if l.strip()]}))')
+          status=$(curl -sS -o /tmp/indexnow.out -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' --data "$body")
+          echo "IndexNow answered $status for $count URLs"; cat /tmp/indexnow.out || true
+          # 200 = taken, 202 = taken, key check pending. Anything else is worth a look.
+          case "$status" in 200|202) ;; *) echo "::warning::IndexNow answered $status" ;; esac
